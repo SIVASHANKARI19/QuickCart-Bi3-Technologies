@@ -1,0 +1,1002 @@
+id,timestamp,source,rating,rating_flag,feedback_text,sentiment,category,summary
+id,timestamp,source,rating,rating_flag,feedback_text,sentiment,category,summary
+1847,unknown,app_store_review,1.0,possible_mismatch,THANK YOU TO THE AGENT PRIYA WHO HANDLED MY COMPLAINT SO WELL - MY GROCERIES ORDER IN PUNE,positive,Staff/Support,"Agent Priya handled complaint well, good service experience"
+1695,02-02-2024,app_store_review,,no_rating,"Five stars, the app is fantastic and reliable (order #409153)",positive,Other,Customer is very satisfied with the app's reliability
+2771,14-02-2024,app_store_review,1.0,ok,"Cannot add address, the save button is greyed out",negative,App Bug,Save button is greyed out when adding address
+2770,15-03-2024,survey_comment,3.0,ok,Works fine for me most of the time,neutral,Other,Mixed experience with QuickCart
+2075,01-04-2024,app_store_review,1.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price - my sushi order in Bangalore,negative,Billing,"Coupon did not apply at checkout, paid full price"
+2529,25-03-2024,app_store_review,5.0,ok,"Oh great, crashed again right at checkout, just love it",negative,App Bug,App crashed during checkout process
+2584,18-03-2024,support_ticket,2.0,ok,Login keeps failing and when I finally got in the coupon did not apply either,negative,App Bug,Login and coupon issues with QuickCart
+2114,21-01-2024,survey_comment,2.0,ok,"My refund still hasn't cooome after 10 days, this is ridiculous (order #190615)",negative,Billing,Refund not processed after 10 days
+2716,unknown,app_store_review,5.0,possible_mismatch,Why is there a service fee I never agreed to on my bill,negative,Billing,Unwanted service fee on bill
+2528,13-03-2024,app_store_review,5.0,possible_mismatch,"Wonderful, charged me twice, exactly what I wanted today",negative,Billing,"Charged twice, not what I wanted"
+2497,05-01-2024,support_ticket,2.0,ok,Driver could not find my building and just cancelled - my groceries order in Bangalore,negative,Delivery,Driver cancelled order due to navigation issues
+2281,01-03-2024,app_store_review,1.0,ok,Payment failed but money got deducted from my account Agent Priya was handling it.,negative,Billing,Payment failed with unauthorized account deduction
+1591,16-03-2024,survey_comment,3.0,ok,"Average experience, could be better",negative,Other,Customer had an average experience that could be improved
+2224,01-10-2024,support_ticket,3.0,ok,App stuck on loading screen for 5 minutes then closed (order #363537),negative,App Bug,App crashed while stuck on loading screen for 5 minutes
+1054,27-01-2024,app_store_review,2.0,ok,The store staff was friendly when I picked up my order (order #132537),positive,Staff/Support,Friendly store staff during order pickup
+1493,09-02-2024,support_ticket,1.0,ok,"Items were missing from my delivery, got only half the order (order #133795)",negative,Delivery,"Missing items in delivery, only half of order received"
+2001,unknown,survey_comment,,no_rating,Payment failed but money got deducted from my account (order #536535),negative,Billing,Payment failed with unauthorized account deduction
+2710,18-01-2024,app_store_review,5.0,ok,Order marked delivered but nothing arrived at my place,negative,Delivery,Order not received despite delivery confirmation
+1689,24-02-2024,app_store_review,2.0,ok,The invoice amount does not match what the app showed me,negative,Billing,Invoice amount does not match app display
+1436,06-02-2024,survey_comment,4.0,ok,"Great experience overall, food always fresh - my thali order in Kolkata",positive,Other,Customer had a great experience with QuickCart
+2234,19-01-2024,survey_comment,1.0,ok,Nobody from support replied to my three emails,negative,Staff/Support,Support team failed to respond to multiple emails
+1682,01-01-2024,app_store_review,1.0,ok,"Items were missing from my delivery, got only half the order (order #908323)",negative,Delivery,"Missing items in delivery, only received half the order"
+1508,21-03-2024,app_store_review,3.0,ok,"PACKAGE WAS LEFT AT THE WRONG DOOR, I NEVER RECEIVED IT AGENT PRIYA WAS HANDLING IT.",negative,Delivery,Package was left at the wrong door
+2384,26-03-2024,survey_comment,2.0,ok,The new version drains my battery so fast Agent Meera was handling it.,negative,App Bug,New version causes battery drain issues
+2039,13-02-2024,app_store_review,2.0,ok,The new version drains my battery so fast - my groceries order in Pune,negative,App Bug,New version causes battery drain with grocery order issue
+1377,25-03-2024,support_ticket,2.0,ok,"Package was left at the wrong door, I never received it Agent Vikram was handling it.",negative,Delivery,Package was left at the wrong door
+2530,28-02-2024,app_store_review,4.0,ok,"BRILLIANT, MY REFUND IS 'ON THE WAY' FOR THE THIRD WEEK NOW, LOVELY",negative,Billing,Refund not processed after three weeks
+2069,23-03-2024,app_store_review,4.0,ok,"Love this app, ordering is so smooth and fast - my milk order in Bangalore",positive,Other,Customer had a smooth and fast ordering experience
+1544,24-02-2024,support_ticket,2.0,ok,Delivery person was rude and threw the bag on the floor (order #137042),negative,Delivery,Delivery person was rude and threw the bag on the floor
+2583,25-02-2024,support_ticket,1.0,ok,Order came late AND I was charged a delivery fee that should have been free,negative,Billing,Charged extra delivery fee on late order
+2204,10-01-2024,app_store_review,3.0,ok,"It is okay, nothing special",neutral,Other,Customer found experience unremarkable
+1692,05-01-2024,survey_comment,2.0,ok,Nobody from support replied to my three emails - my thali order in Kolkata,negative,Staff/Support,Support failed to respond to multiple emails
+2610,03-02-2024,app_store_review,,no_rating,Please add more vegan restaurants to the platform,neutral,Other,Customer wants more vegan restaurant options on the platform
+1350,02-11-2024,app_store_review,5.0,ok,"Love this app, ordering is so smooth and fast (order #245117)",positive,Other,Customer loves the app's smooth and fast ordering process
+1801,12-01-2024,app_store_review,2.0,ok,Search bar shows no results even for items that exist (order #954678),negative,App Bug,Search bar not showing results for existing items
+1882,06-01-2024,support_ticket,1.0,ok,Notifications stopped working after the update Agent Meera was handling it.,negative,App Bug,Notifications stopped working after the update
+2713,19-01-2024,app_store_review,5.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price,negative,Billing,Coupon failed to apply at checkout
+2368,07-02-2024,survey_comment,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #262315),positive,Staff/Support,Customer service agent handled complaint well
+2092,23-01-2024,support_ticket,1.0,ok,"Cannot add address, the save button is greyed out Agent Rahul was handling it.",negative,App Bug,Save button is greyed out when adding address
+2437,12-01-2024,app_store_review,2.0,ok,"Cannot add address, the save button is greyed out Agent Vikram was handling it.!!!!",negative,App Bug,Save button is greyed out when adding address
+2254,13-02-2024,app_store_review,3.0,ok,"My refund still hasn't come after 10 days, this is ridiculous (order #523158)",negative,Billing,Refund not received after 10 days
+1126,unknown,survey_comment,3.0,ok,Login button does nothing on the latest update Agent Rahul was handling it.!!!!,negative,App Bug,Login button not working after latest update
+1768,07-03-2024,survey_comment,2.0,ok,WHY IS THERE A SERVICE FEE I NEVER AGREED TO ON MY BILL,negative,Billing,Unwanted service fee on bill without agreement
+1230,11-03-2024,app_store_review,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #419457),positive,Staff/Support,Customer service agent handled complaint well
+2670,unknown,support_ticket,1.0,ok,Pedido llego tarde y faltaban articulos,negative,Delivery,Order arrived late with missing items
+1244,13-02-2024,app_store_review,2.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price (order #491439),negative,Billing,"Coupon failed to apply at checkout, paid full price"
+2098,12-03-2024,app_store_review,2.0,ok,Nobody from support replied to my three emails (order #467476),negative,Staff/Support,Support failed to respond to multiple emails
+1447,10-02-2024,support_ticket,1.0,ok,Login button does nothing on the latest update (order #660957),negative,App Bug,Login button does not work after latest update
+1712,21-02-2024,support_ticket,2.0,ok,"Package was left at the wrong door, I never received it",negative,Delivery,Package was left at the wrong door
+1703,25-03-2024,survey_comment,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #456855),positive,Staff/Support,Customer service agent handled complaint well
+1677,06-01-2024,survey_comment,,no_rating,"Items were missing frooom my delivery, got only half the order (order #198123)",negative,Delivery,"Missing items in delivery, only received half the order"
+1495,17-01-2024,support_ticket,4.0,ok,"Super easy to use and quick checkout, well done team Agent Neha was handling it.",positive,Staff/Support,Agent Neha provided good support experience
+1623,25-01-2024,app_store_review,2.0,ok,SEARCH BAR SHOWS NO RESULTS EVEN FOR ITEMS THAT EXIST. THIS IS THE FIRST TIME.,negative,App Bug,Search bar shows no results for existing items
+1501,28-01-2024,survey_comment,3.0,ok,My order arrived almost an hour late and the food was cold Agent Vikram was handling it.,negative,Delivery,Order arrived late and food was cold
+1018,02-01-2024,support_ticket,3.0,ok,Customer care kept me on hold for 40 minutes then disconnected. This is the first time.,negative,Staff/Support,Customer care had a poor support experience
+2326,11-03-2024,survey_comment,1.0,ok,Waited two hours and the order was finally cancelled by the app. This is the third time.,negative,App Bug,Order cancelled due to app issues for the third time
+1478,02-01-2024,survey_comment,1.0,ok,Notifications stopped working after the update. This is the fourth time.,negative,App Bug,Notifications stopped working after the update.
+1376,17-01-2024,support_ticket,5.0,ok,"Five stars, the app is fantastic and reliable - my milk order in Delhi",positive,Other,Customer is satisfied with the app and delivery
+2476,unknown,support_ticket,,no_rating,Delivery persooon was rude and threw the bag on the floor. This is the fourth time.,negative,Delivery,Delivery person was rude and threw the bag on the floor.
+1567,02-03-2024,app_store_review,4.0,ok,"Five stars, the app is fantastic and reliable - my biryani order in Chennai",positive,Other,Customer had a positive experience with the app
+1761,unknown,survey_comment,,no_rating,"Package was left at the wrong door, I never received it. This is the second time.",negative,Delivery,Package was left at the wrong door twice
+1458,17-02-2024,survey_comment,3.0,ok,App stuck on loading screen for 5 minutes then closed. This is the fourth time.,negative,App Bug,App crashed multiple times due to loading screen issues
+1479,28-02-2024,app_store_review,5.0,ok,"Love this app, ordering is so smooth and fast Agent Meera was handling it.",positive,Staff/Support,Customer had a positive experience with Agent Meera
+2245,24-02-2024,app_store_review,1.0,ok,"Package was left at the wrong door, I never received it - my thali order in Chennai",negative,Delivery,Order was delivered to wrong door in Chennai
+1180,09-02-2024,app_store_review,3.0,ok,"Cannot add address, the save button is greyed out - my milk order in Delhi",negative,App Bug,App crashed while trying to add address
+2791,16-01-2024,app_store_review,5.0,possible_mismatch,why is there a service fee i never agreed to on my bill,negative,Billing,Unwanted service fee on bill
+1558,unknown,support_ticket,3.0,ok,Works fine for me most of the time!!!!,positive,Other,Generally satisfied with QuickCart's performance
+1108,unknown,support_ticket,1.0,ok,The support agent was very helpful and solved my issue quickly (order #602248),positive,Staff/Support,Support agent was very helpful and solved issue quickly
+1148,02-02-2024,support_ticket,1.0,ok,"Items were missing from my delivery, got only half the order",negative,Delivery,"Missing items in delivery, only received half the order"
+2606,22-03-2024,survey_comment,,no_rating,What are your office timings on weekends,neutral,Staff/Support,Customer inquired about office timings on weekends
+1621,01-01-2024,survey_comment,3.0,ok,"I was charged twice for the same order, please refund the extra amount - my fruits order in Pune",negative,Billing,Customer was charged twice for the same order
+1726,03-03-2024,support_ticket,,no_rating,Thank you to the agent Priya who handled my complaint so well Agent Anil was handling it.,positive,Staff/Support,Customer service agent handled complaint well
+1254,03-03-2024,survey_comment,,no_rating,"Super easy to use and quick checkout, well done team - my fruits order in Chennai",positive,Other,User had a smooth and easy checkout experience
+2787,24-03-2024,app_store_review,3.0,ok,Works fine for me most of the time.,neutral,Other,Mixed experience with QuickCart functionality
+2108,unknown,app_store_review,1.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price (order #160006),negative,Billing,"Coupon did not apply at checkout, paid full price"
+1600,18-01-2024,app_store_review,1.0,ok,App keeps crashing every time I open the cart Agent Vikram was handling it.!!!!,negative,App Bug,App crashes every time I open the cart
+1955,unknown,support_ticket,1.0,ok,COUPON SAVE50 DID NOT APPLY AT CHECKOUT AND I PAID FULL PRICE,negative,Billing,"Coupon did not apply at checkout, paid full price"
+2718,01-03-2024,app_store_review,5.0,possible_mismatch,"I was charged twice for the same order, please refund the extra amount",negative,Billing,Customer was charged twice for the same order
+2056,08-02-2024,survey_comment,2.0,ok,"My refund still hasn't come after 10 days, this is ridiculous",negative,Billing,Refund not received after 10 days
+2242,02-12-2024,survey_comment,2.0,ok,The store staff was friendly when I picked up my order - my fruits order in Mumbai,positive,Staff/Support,Friendly store staff during pickup
+1207,24-03-2024,app_store_review,2.0,ok,App keeps crashing every time I ooopen the cart,negative,App Bug,App crashes when opening the cart
+2793,06-02-2024,app_store_review,3.0,ok,App stuck on loading screen for 5 minutes then closed (order #220898),negative,App Bug,App crashed while loading screen for 5 minutes
+2452,26-01-2024,support_ticket,,no_rating,"Double deduction on my card for order, need this reversed asap. This is the fourth time.",negative,Billing,"Double deduction on card, need reversal asap."
+2147,02-09-2024,survey_comment,1.0,ok,Waited two hours and the order was finally cancelled by the app (order #831618)!!!!,negative,App Bug,Order cancellation app crashed after two hours wait
+1920,unknown,support_ticket,1.0,ok,Search bar shows no results even for items that exist. This is the first time.,negative,App Bug,Search bar shows no results for existing items
+1291,20-03-2024,app_store_review,1.0,ok,Login button does nothing on the latest update (order #567676),negative,App Bug,Login button not working after latest update
+1667,24-02-2024,survey_comment,,no_rating,Search bar shows no results even for items that exist (order #952924),negative,App Bug,Search bar shows no results for existing items
+1504,18-01-2024,survey_comment,3.0,ok,My order arrived almost an hour late and the food was cold (order #673929),negative,Delivery,Order arrived late and food was cold
+1869,13-01-2024,app_store_review,2.0,ok,App stuck on loading screen for 5 minutes then closed (order #102342),negative,App Bug,App crashed while stuck on loading screen for 5 minutes
+1195,24-01-2024,app_store_review,1.0,ok,Delivery person was rude and threw the bag on the floor Agent Neha was handling it.,negative,Delivery,Delivery person was rude and threw the bag on the floor
+2779,26-03-2024,support_ticket,5.0,ok,"Super easy to use and quick checkout, well done team - my milk order in Mumbai",positive,Other,User had a smooth and easy checkout experience
+2462,01-08-2024,survey_comment,1.0,ok,The map screen freezes and I cannot place an order (order #322623),negative,App Bug,Order placement failed due to map screen freezing
+2396,unknown,app_store_review,4.0,ok,"Super easy to use and quick checkout, well done team",positive,Other,User found QuickCart easy to use and checkout process quick
+2148,unknown,support_ticket,,no_rating,Order marked delivered but nothing arrived at my place (order #884346),negative,Delivery,Order not received despite delivery confirmation
+2313,unknown,app_store_review,1.0,ok,"Cannot add address, the save button is greyed out - my burger order in Mumbai",negative,App Bug,App crashed while trying to add address in Mumbai
+1157,22-02-2024,app_store_review,,no_rating,"My refund still hasn't come after 10 days, this is ridiculous - my sushi order in Pune",negative,Billing,Refund not received after 10 days
+1815,08-02-2024,survey_comment,5.0,ok,"Great experience overall, food always fresh Agent Neha was handling it.",positive,Staff/Support,Agent Neha provided good customer service experience
+2262,unknown,survey_comment,1.0,ok,Order marked delivered but nothing arrived at my place (order #248249),negative,Delivery,Order not received despite delivery confirmation
+2143,09-03-2024,survey_comment,,no_rating,"Great experience overall, food always fresh. This is the second time.",positive,Other,Customer had a great experience with fresh food.
+2008,03-01-2024,app_store_review,1.0,ok,The suppooort agent was very helpful and solved my issue quickly. This is the second time.,positive,Staff/Support,Support agent was helpful and solved issue quickly
+2797,21-01-2024,app_store_review,,no_rating,"great experience overall, food always fresh",positive,Other,Customer had a great experience with fresh food
+2758,12-03-2024,support_ticket,5.0,ok,"Looove this app, ordering is so smooth and fast (order #941356)",positive,Other,Customer loves the app's smooth and fast ordering process
+1121,23-01-2024,support_ticket,2.0,ok,"DOUBLE DEDUCTION ON MY CARD FOR ORDER, NEED THIS REVERSED ASAP AGENT ANIL WAS HANDLING IT.",negative,Billing,Double deduction on card for order needs reversal ASAP
+1759,21-02-2024,support_ticket,2.0,ok,App keeps crashing every time I open the cart (order #426806),negative,App Bug,App crashes when opening the cart
+1966,18-02-2024,survey_comment,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #322481),positive,Staff/Support,Customer praised agent Priya's complaint handling skills
+2051,16-02-2024,support_ticket,5.0,ok,"Great experience overall, food always fresh",positive,Other,Customer had a great experience with fresh food
+2097,23-01-2024,support_ticket,2.0,ok,"Items were missing from my delivery, got only half the order - my pizza order in Bangalore",negative,Delivery,"Missing items in delivery, received only half the order"
+1597,26-02-2024,app_store_review,2.0,ok,Chat support gave me copy paste answers that did not help - my sushi order in Hyderabad,negative,Staff/Support,Chat support was unhelpful with order issues
+1705,unknown,survey_comment,,no_rating,"My refund still hasn't come after 10 days, this is ridiculous (order #223794)",negative,Billing,Refund not received after 10 days
+1141,11-01-2024,support_ticket,1.0,ok,Got charged for a subscription I cancelled last month (order #185569),negative,Billing,Charged for cancelled subscription last month
+1324,01-12-2024,app_store_review,,no_rating,Waited two hours and the order was finally cancelled by the app (order #597635),negative,App Bug,Order cancellation failed due to app issue
+1492,23-03-2024,app_store_review,,no_rating,"Great experience overall, food always fresh (order #917707)",positive,Other,Customer had a great experience with fresh food
+2155,12-01-2024,survey_comment,1.0,ok,Search bar shows no results even for items that exist (order #755879),negative,App Bug,Search bar not showing results for existing items
+1553,03-11-2024,support_ticket,5.0,possible_mismatch,"Best delivery service in my city, never had an issue Agent Meera was handling it.",positive,Staff/Support,Agent Meera handled delivery service issue effectively
+1594,04-03-2024,survey_comment,,no_rating,WHY IS THERE A SERVICE FEE I NEVER AGREED TO ON MY BILL (ORDER #180685),negative,Billing,Unwanted service fee on bill without agreement
+1599,02-02-2024,app_store_review,3.0,ok,"Average experience, could be better!!!!",negative,Other,Customer had an average experience that could be improved
+1864,28-01-2024,support_ticket,,no_rating,The support agent was very helpful and solved my issue quickly,positive,Staff/Support,Support agent was helpful and solved issue quickly
+1128,17-01-2024,support_ticket,,no_rating,Delivery person was rude and threw the bag on the floor,negative,Delivery,Delivery person was rude and threw the bag on the floor
+2305,03-01-2024,app_store_review,3.0,ok,"My refund still hasn't cooome after 10 days, this is ridiculous (order #245453)",negative,Billing,Refund not processed after 10 days
+2181,11-03-2024,survey_comment,5.0,possible_mismatch,"Best delivery service in my city, never had an issue",positive,Delivery,Customer had a positive delivery experience
+1873,22-02-2024,support_ticket,1.0,ok,"ITEMS WERE MISSING FROM MY DELIVERY, GOT ONLY HALF THE ORDER. THIS IS THE THIRD TIME.",negative,Delivery,"Missing items in delivery, third time it happened"
+1990,18-02-2024,app_store_review,5.0,ok,"Love this app, ordering is so smooth and fast - my milk order in Hyderabad",positive,Other,Customer is satisfied with the app's smooth ordering process
+1414,20-02-2024,app_store_review,1.0,ok,My order arrived almost an hour late and the food was cold,negative,Delivery,Order arrived late and food was cold
+2466,14-01-2024,survey_comment,5.0,ok,"SUPER EASY TO USE AND QUICK CHECKOUT, WELL DONE TEAM (ORDER #842561)",positive,Other,Easy to use and quick checkout process
+2017,16-02-2024,support_ticket,3.0,ok,WHY IS THERE A SERVICE FEE I NEVER AGREED TO ON MY BILL (ORDER #797576),negative,Billing,Unwanted service fee on bill without agreement
+1331,02-03-2024,app_store_review,3.0,ok,Delivery person was rude and threw the bag on the floor (order #538897),negative,Delivery,Delivery person was rude and threw the bag on the floor
+2682,01-01-2024,survey_comment,1.0,ok,"App bahut acchi hai, bahut fast hai",positive,App Bug,App is very good and fast
+1823,01-01-2024,support_ticket,1.0,ok,"My refund still hasn't come after 10 days, this is ridiculous - my burger order in Hyderabad",negative,Billing,Refund not received after 10 days
+1532,25-02-2024,support_ticket,2.0,ok,The new version drains my battery so fast (order #214027),negative,App Bug,New version causes battery drain issues
+1663,26-02-2024,support_ticket,,no_rating,"Items were missing from my delivery, got only half the order (order #820861)",negative,Delivery,"Missing items in delivery, only received half the order"
+1991,16-01-2024,support_ticket,2.0,ok,Got charged for a subscription I cancelled last month - my milk order in Delhi,negative,Billing,Charged for cancelled subscription and milk order
+1904,17-02-2024,support_ticket,,no_rating,ok i guess!!!!,negative,Other,Customer is unhappy with their experience
+1210,12-02-2024,survey_comment,2.0,ok,Waited two hours and the order was finally cancelled by the app - my sushi order in Kolkata,negative,Delivery,Order took two hours to cancel in Kolkata
+2698,14-02-2024,app_store_review,2.0,ok,Le livreur etait tres impoli et la commande etait froide,negative,Delivery,Delivery person was impolite and order was cold
+1382,18-01-2024,app_store_review,,no_rating,Order marked delivered but nothing arrived at my place (order #176806),negative,Delivery,Order not received despite marked as delivered
+1144,21-03-2024,app_store_review,4.0,ok,"Super easy to use and quick checkout, well done team (order #977330)",positive,Other,Easy to use and quick checkout process
+1693,05-03-2024,support_ticket,3.0,ok,"It is oookay, nothing special",neutral,Other,Customer found experience unremarkable
+2067,17-01-2024,survey_comment,1.0,ok,My order arrived almost an hour late and the food was cold - my fruits order in Delhi,negative,Delivery,Order arrived late and food was cold
+2339,15-01-2024,support_ticket,5.0,ok,"Great experience overall, food always fresh - my milk order in Bangalore",positive,Other,Customer had a positive experience with food delivery
+1846,22-01-2024,app_store_review,3.0,ok,Customer care kept me on hold for 40 minutes then disconnected Agent Neha was handling it.,negative,Staff/Support,Customer care had a poor support experience
+1169,17-02-2024,support_ticket,1.0,ok,Waited two hours and the order was finally cancelled by the app - my fruits order in Hyderabad,negative,App Bug,Order cancellation failed due to app issue
+2293,unknown,survey_comment,1.0,ok,Login button does nothing on the latest update!!!!,negative,App Bug,Login button not working after latest update
+1540,28-03-2024,app_store_review,,no_rating,"Super easy to use and quick checkout, well done team - my biryani order in Hyderabad",positive,Other,Customer had a positive experience with QuickCart
+2519,25-02-2024,app_store_review,5.0,ok,"Brilliant, my refund is 'on the way' for the third week now, lovely!!!!",negative,Billing,Refund not processed after three weeks
+2386,unknown,survey_comment,3.0,ok,The stooore staff was friendly when I picked up my order,positive,Staff/Support,Friendly staff during order pickup
+1987,unknown,app_store_review,2.0,ok,Search bar shows no results even for items that exist (order #814544),negative,App Bug,Search bar not showing results for existing items
+2073,21-02-2024,app_store_review,2.0,ok,The new version drains my battery so fast Agent Neha was handling it.,negative,App Bug,New version causes battery drain issues
+2196,08-02-2024,survey_comment,1.0,ok,Delivery person was rude and threw the bag on the floor (order #968454),negative,Delivery,Delivery person was rude and threw the bag on the floor
+2379,14-03-2024,app_store_review,2.0,ok,Customer care kept me on hold for 40 minutes then disconnected Agent Anil was handling it.,negative,Staff/Support,Customer care had a poor support experience
+1890,15-03-2024,app_store_review,2.0,ok,Login button does nothing on the latest update. This is the first time.,negative,App Bug,Login button not working after latest update
+1443,25-02-2024,app_store_review,1.0,ok,Why is there a service fee I never agreed to on my bill - my sushi order in Delhi,negative,Billing,Unwanted service fee on bill for sushi order
+1137,26-02-2024,app_store_review,3.0,ok,Food was spilled all over the bag when it reached me - my burger order in Hyderabad,negative,Delivery,Order arrived with food spilled all over the bag
+1696,unknown,support_ticket,,no_rating,"Five stars, the app is fantastic and reliable. This is the third time.",positive,App Bug,App crashed multiple times despite being reliable
+2461,20-01-2024,app_store_review,2.0,ok,The map screen freezes and I cannot place an order,negative,App Bug,"Map screen freezes, cannot place order"
+1932,25-02-2024,app_store_review,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #289030),positive,Staff/Support,Customer praised agent Priya's complaint handling skills
+1448,12-02-2024,support_ticket,1.0,ok,"I was charged twice for the same order, please refund the extra amount - my milk order in Hyderabad",negative,Billing,Customer was charged twice for the same order
+1386,18-03-2024,support_ticket,1.0,ok,"Items were missing from my delivery, got only half the order (order #105274)",negative,Delivery,"Missing items in delivery, only received half the order"
+1039,11-03-2024,survey_comment,2.0,ok,"Package was left at the wrong door, I never received it - my groceries order in Chennai",negative,Delivery,Order was delivered to wrong door in Chennai
+1895,07-03-2024,support_ticket,,no_rating,Nobody from support replied to my three emails (order #563664),negative,Staff/Support,Support failed to respond to multiple emails
+1358,unknown,app_store_review,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well,positive,Staff/Support,Customer service agent handled complaint well
+2244,unknown,app_store_review,2.0,ok,"Package was left at the wrong door, I never received it (order #336802)",negative,Delivery,"Order was left at wrong door, not received"
+2023,unknown,app_store_review,5.0,ok,"Five stars, the app is fantastic and reliable",positive,Other,Customer is very satisfied with the app's performance
+1952,18-01-2024,app_store_review,3.0,ok,"I was charged twice for the same order, please refund the extra amount. This is the second time.",negative,Billing,Customer was charged twice for the same order
+1036,09-01-2024,survey_comment,,no_rating,Search bar shooows no results even for items that exist (order #792094),negative,App Bug,Search bar not showing results for existing items
+1795,09-01-2024,survey_comment,3.0,ok,The new version drains my battery so fast (order #804005),negative,App Bug,New version causes battery drain issues
+1106,03-05-2024,app_store_review,1.0,ok,Payment failed but money got deducted from my account. This is the first time.!!!!,negative,Billing,Payment failed despite money being deducted
+1330,13-03-2024,survey_comment,2.0,ok,Payment failed but money got deducted from my account,negative,Billing,Payment failed with unauthorized account deduction
+2609,15-03-2024,survey_comment,,no_rating,Is there a referral program for inviting friends,neutral,Other,Customer inquires about referral program for friends
+2324,16-02-2024,support_ticket,2.0,ok,Driver could not find my building and just cancelled - my biryani order in Delhi,negative,Delivery,Driver cancelled order due to navigation issues
+2534,22-01-2024,app_store_review,4.0,ok,"Brilliant, my refund is 'on the way' for the third week now, lovely",negative,Billing,Refund not processed after three weeks
+2124,19-02-2024,app_store_review,,no_rating,Payment failed but money got deducted from my account Agent Rahul was handling it.,negative,Billing,Payment failed with unauthorized account deduction
+1949,18-02-2024,support_ticket,5.0,ok,"Five stars, the app is fantastic and reliable - my biryani order in Delhi",positive,Other,Customer had a positive experience with the app
+1748,14-03-2024,app_store_review,1.0,ok,Nobody from support replied to my three emails (order #687324),negative,Staff/Support,Support failed to respond to multiple emails
+1445,26-03-2024,app_store_review,2.0,ok,The map screen freezes and I cannot place an order - my burger order in Delhi,negative,App Bug,"Map screen freezes, preventing order placement"
+1117,15-02-2024,survey_comment,,no_rating,"Love this app, ordering is so smooth and fast (order #656251)",positive,Other,Customer is satisfied with the app's ordering process
+1043,02-08-2024,app_store_review,1.0,ok,Customer care kept me on hold for 40 minutes then disconnected!!!!,negative,Staff/Support,Customer care had a poor support experience
+2616,11-03-2024,survey_comment,,no_rating,"Random question, who designed your logo it looks nice",positive,Other,Customer complimented the logo design
+1166,11-03-2024,app_store_review,5.0,possible_mismatch,"Best delivery service in my city, never had an issue - my sushi ooorder in Hyderabad",positive,Delivery,Customer had a positive delivery experience in Hyderabad
+1804,01-08-2024,app_store_review,1.0,ok,"Cannot add address, the save button is greyed out - my burger order in Delhi",negative,App Bug,Save button greyed out while adding address
+2394,08-02-2024,app_store_review,2.0,ok,The invoice amount does not match what the app showed me (order #581827),negative,Billing,Invoice amount does not match order total
+1925,02-03-2024,survey_comment,,no_rating,"Great experience overall, food always fresh (order #753756)",positive,Other,Customer had a great experience with fresh food
+2511,25-03-2024,app_store_review,5.0,ok,"Perfect, the app froze again, what a wonderful feature",negative,App Bug,"App freezes, causing inconvenience to users"
+1417,25-02-2024,survey_comment,,no_rating,APP KEEPS CRASHING EVERY TIME I OPEN THE CART - MY PIZZA ORDER IN MUMBAI,negative,App Bug,App crashes every time I open the cart
+1155,13-02-2024,support_ticket,,no_rating,ORDER MARKED DELIVERED BUT NOTHING ARRIVED AT MY PLACE - MY GROCERIES ORDER IN DELHI,negative,Delivery,Order marked delivered but groceries did not arrive
+1079,14-01-2024,app_store_review,2.0,ok,Payment failed but money got deducted from my account Agent Sana was handling it.,negative,Billing,Payment failed with unauthorized account deduction
+2439,14-01-2024,support_ticket,,no_rating,Login button does nothing on the latest update (order #921251)!!!!,negative,App Bug,Login button does not work after latest update
+2658,01-01-2024,app_store_review,1.0,ok,aaaaaaaaaaaaaaa,neutral,Other,Feedback contains only random characters
+1534,19-03-2024,survey_comment,,no_rating,"Cannot add address, the save button is greyed out (order #814622)",negative,App Bug,Save button is greyed out when adding address
+1797,25-01-2024,support_ticket,,no_rating,"Super easy to use and quick checkout, well done team (order #104892)",positive,Other,Easy to use and quick checkout process
+2048,18-03-2024,app_store_review,1.0,ok,Customer care kept me on hold for 40 minutes then disconnected Agent Arjun was handling it.,negative,Staff/Support,Customer care had a poor support experience
+1168,27-02-2024,support_ticket,2.0,ok,The new version drains my battery so fast,negative,App Bug,New version causes battery drain issues
+2768,03-11-2024,app_store_review,1.0,ok,My order arrived almost an hour late and the food was cold - my thali order in Mumbai,negative,Delivery,Order arrived late and food was cold in Mumbai
+1691,unknown,app_store_review,1.0,ok,My order arrived almost an hour late and the food was cold - my pizza order in Mumbai,negative,Delivery,Order arrived late and food was cold in Mumbai
+1427,02-03-2024,app_store_review,2.0,ok,Login button does nothing on the latest update (order #938095),negative,App Bug,Login button does not work after latest update
+2074,20-02-2024,support_ticket,,no_rating,"Great experience overall, food always fresh Agent Arjun was handling it.",positive,Staff/Support,Agent Arjun provided good customer service experience
+1843,24-03-2024,survey_comment,5.0,ok,"Great experience oooverall, food always fresh",positive,Other,Customer had a great experience with fresh food
+2331,27-01-2024,survey_comment,2.0,ok,The invoice amount does not match what the app showed me. This is the fourth time.!!!!,negative,Billing,"Invoice amount mismatch, fourth time it happened"
+2286,28-03-2024,app_store_review,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (ooorder #847204)",positive,Delivery,Customer had a positive delivery experience in their city
+1405,20-03-2024,support_ticket,1.0,ok,Chat support gave me copy paste answers that did not help (order #818894),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+2810,17-02-2024,app_store_review,,no_rating,The new version drains my battery so fast. This is the fourth time.,negative,App Bug,New version causes battery drain and frequent crashes
+1313,13-03-2024,support_ticket,4.0,ok,"Super easy to use and quick checkout, well done team. This is the second time.",positive,Other,Customer praises ease of use and quick checkout process
+2426,20-02-2024,support_ticket,5.0,ok,"SUPER EASY TO USE AND QUICK CHECKOUT, WELL DONE TEAM. THIS IS THE THIRD TIME.",positive,Other,Customer praises ease of use and quick checkout process
+1132,21-02-2024,app_store_review,3.0,ok,Delivery person was rude and threw the bag on the floor - my milk order in Chennai,negative,Delivery,Delivery person was rude and threw the order on the floor
+1147,unknown,survey_comment,,no_rating,THE MAP SCREEN FREEZES AND I CANNOT PLACE AN ORDER AGENT VIKRAM WAS HANDLING IT.,negative,App Bug,"Map screen freezes, preventing order placement"
+2518,03-02-2024,app_store_review,5.0,possible_mismatch,"WONDERFUL, CHARGED ME TWICE, EXACTLY WHAT I WANTED TODAY",negative,Billing,Charged twice for the same purchase unexpectedly
+1490,10-02-2024,support_ticket,1.0,ok,Got charged for a subscription I cancelled last month,negative,Billing,Charged for cancelled subscription last month
+1239,01-02-2024,survey_comment,1.0,ok,"Double deduction on my card for order, need this reversed asap - my fruits order in Pune",negative,Billing,Double deduction on card for order needs reversal ASAP
+1391,15-02-2024,support_ticket,,no_rating,"Best delivery service in my city, never had an issue Agent Vikram was handling it.",positive,Staff/Support,Agent Vikram handled delivery service issue effectively
+1531,03-04-2024,app_store_review,1.0,ok,The store staff was friendly when I picked up my order,positive,Staff/Support,Friendly store staff during order pickup
+1288,21-03-2024,support_ticket,3.0,ok,Payment failed but money got deducted from my account (order #963684),negative,Billing,Payment failed with unauthorized account deduction
+2157,15-01-2024,support_ticket,1.0,ok,"My refund still hasn't cooome after 10 days, this is ridiculous",negative,Billing,Refund not processed after 10 days
+1202,08-03-2024,support_ticket,,no_rating,Search bar shows no results even for items that exist Agent Priya was handling it.!!!!,negative,App Bug,Search bar not showing results for existing items
+2062,unknown,app_store_review,1.0,ok,Why is there a service fee I never agreed to on my bill Agent Rahul was handling it.!!!!,negative,Billing,Unwanted service fee on bill with poor customer service
+1894,04-03-2024,survey_comment,2.0,ok,App stuck on loading screen for 5 minutes then closed (order #116398),negative,App Bug,App crashed while stuck on loading screen for 5 minutes
+1444,14-02-2024,app_store_review,2.0,ok,The support agent was very helpful and solved my issue quickly. This is the second time.,positive,Staff/Support,Support agent was helpful and solved issue quickly
+1661,01-02-2024,survey_comment,5.0,ok,"Love this app, ordering is so smooth and fast. This is the second time.",positive,Other,Customer is satisfied with the app's performance and speed.
+1257,unknown,support_ticket,,no_rating,App stuck on loading screen for 5 minutes then closed - my biryani order in Delhi,negative,App Bug,"App crashed while loading, lost order in Delhi"
+1684,16-02-2024,app_store_review,1.0,ok,Got charged for a subscription I cancelled last month. This is the fourth time.,negative,Billing,Charged for cancelled subscription multiple times
+1429,20-02-2024,support_ticket,1.0,ok,Delivery person was rude and threw the bag on the floor (order #375617),negative,Delivery,Delivery person was rude and threw the bag on the floor
+1078,unknown,support_ticket,2.0,ok,Waited twooo hours and the order was finally cancelled by the app. This is the first time.,negative,App Bug,Order cancelled after two hours due to app issue
+2231,24-02-2024,app_store_review,3.0,ok,Food was spilled all over the bag when it reached me - my groceries order in Kolkata,negative,Delivery,Groceries order arrived with spilled food in the bag
+1278,11-01-2024,support_ticket,,no_rating,"Double deduction on my card for order, need this reversed asap",negative,Billing,Double deduction on card for order needs reversal
+2191,unknown,support_ticket,2.0,ok,App stuck on loading screen for 5 minutes then closed (order #883968),negative,App Bug,App crashed while stuck on loading screen for 5 minutes
+1867,22-03-2024,support_ticket,2.0,ok,Nobody from support replied to my three emails Agent Priya was handling it.,negative,Staff/Support,Support agent unresponsive to customer's emails
+2130,25-01-2024,survey_comment,2.0,ok,Driver could not find my building and just cancelled - my pizza order in Mumbai,negative,Delivery,Driver cancelled pizza order due to navigation issues
+2677,unknown,survey_comment,2.0,ok,La aplicacion se cierra sola cada vez que intento pagar,negative,App Bug,App crashes when trying to make a payment
+2085,07-03-2024,survey_comment,,no_rating,"FIVE STARS, THE APP IS FANTASTIC AND RELIABLE",positive,Other,Customer loves the app's reliability and performance
+2088,15-02-2024,app_store_review,5.0,ok,"Super easy to use and quick checkout, well done team (order #126101)",positive,Other,Easy to use and quick checkout process
+2483,08-02-2024,survey_comment,2.0,ok,My order arrived almost an hour late and the food was cold Agent Rahul was handling it.,negative,Delivery,Order arrived late and food was cold
+1021,07-03-2024,app_store_review,2.0,ok,ORDER MARKED DELIVERED BUT NOTHING ARRIVED AT MY PLACE,negative,Delivery,Order not received despite marked as delivered
+1038,04-02-2024,survey_comment,2.0,ok,Chat support gave me copy paste answers that did not help Agent Vikram was handling it.,negative,Staff/Support,Chat support was unhelpful with copy-paste answers
+2330,18-02-2024,survey_comment,,no_rating,Login button does nothing on the latest update - my pizza order in Pune,negative,App Bug,Login button not working after latest update
+1362,06-02-2024,support_ticket,4.0,ok,"Great experience overall, food always fresh. This is the third time.",positive,Other,Customer had a positive experience with QuickCart
+1473,11-03-2024,survey_comment,5.0,ok,"Super easy to use and quick checkout, well done team (order #649855)",positive,Other,Easy to use and quick checkout process
+1570,11-01-2024,support_ticket,5.0,ok,"SUPER EASY TO USE AND QUICK CHECKOUT, WELL DONE TEAM - MY THALI ORDER IN BANGALORE",positive,Other,Customer had a positive experience with QuickCart
+1750,11-01-2024,survey_comment,2.0,ok,The new version drains my battery so fast. This is the third time.,negative,App Bug,New version causes battery drain and frequent crashes
+2496,26-01-2024,support_ticket,2.0,ok,"Items were missing from my delivery, got only half the order (order #288526)",negative,Delivery,"Missing items in delivery, only half of order received"
+1410,12-01-2024,app_store_review,1.0,ok,My order arrived almost an hour late and the food was cold - my burger order in Chennai,negative,Delivery,Order arrived late and food was cold in Chennai
+1204,11-03-2024,app_store_review,2.0,ok,Nobody from support replied to my three emails - my milk order in Chennai,negative,Staff/Support,Support failed to respond to multiple emails
+1526,25-02-2024,survey_comment,3.0,ok,"Double deduction on my card for order, need this reversed asap (order #425469)",negative,Billing,Double deduction on card for order needs reversal
+2775,13-02-2024,support_ticket,4.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #292843)",positive,Delivery,Customer had a positive delivery experience in their city
+2680,02-09-2024,survey_comment,1.0,ok,"Mera refund abhi tak nahi aaya, bahut bura service hai",negative,Billing,"Refund not received, poor service experience"
+1938,07-01-2024,app_store_review,2.0,ok,Food was spilled all over the bag when it reached me,negative,Delivery,Order arrived with food spilled on the bag
+2581,unknown,support_ticket,2.0,ok,"Driver was rude and items were missing, also the refund never came",negative,Delivery,Driver was rude and items were missing
+1512,11-02-2024,support_ticket,3.0,ok,The map screen freezes and I cannot place an order - my milk order in Kolkata,negative,App Bug,"Map screen freezes, preventing order placement"
+1214,unknown,survey_comment,2.0,ok,"Package was left at the wrong door, I never received it (order #258366)",negative,Delivery,Order was left at the wrong door
+2276,05-02-2024,support_ticket,3.0,ok,"My refund still hasn't come after 10 days, this is ridiculous (order #745210)",negative,Billing,Refund not received after 10 days
+1583,27-02-2024,survey_comment,1.0,ok,Waited two hours and the order was finally cancelled by the app,negative,App Bug,Order cancellation failed due to app issue
+1100,16-01-2024,app_store_review,,no_rating,The new version drains my battery so fast (order #147549),negative,App Bug,New version causes battery drain issues
+1433,04-02-2024,app_store_review,3.0,ok,Why is there a service fee I never agreed to on my bill (order #953350),negative,Billing,Unwanted service fee on bill without consent
+1053,16-01-2024,support_ticket,1.0,ok,The new version drains my battery so fast (order #972335),negative,App Bug,New version causes battery drain issues
+2405,18-01-2024,survey_comment,5.0,ok,"Love this app, ordering is so smooth and fast Agent Sana was handling it.",positive,Staff/Support,Customer had a positive experience with Agent Sana
+1067,13-02-2024,support_ticket,1.0,ok,MY ORDER ARRIVED ALMOST AN HOUR LATE AND THE FOOD WAS COLD (ORDER #600935),negative,Delivery,Order arrived late and food was cold
+1625,07-03-2024,support_ticket,1.0,ok,The support agent was very helpful and solved my issue quickly (order #472058),positive,Staff/Support,Support agent was helpful and solved issue quickly
+1113,25-02-2024,app_store_review,3.0,ok,Order marked delivered but nothing arrived at my place Agent Neha was handling it.,negative,Delivery,Order not received despite delivery confirmation
+1077,22-03-2024,survey_comment,1.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price - my thali order in Kolkata,negative,Billing,"Coupon failed to apply at checkout, paid full price"
+1390,01-02-2024,app_store_review,2.0,ok,Nobody from support replied to my three emails. This is the third time.,negative,Staff/Support,Support failed to respond to multiple emails.
+1476,17-01-2024,app_store_review,3.0,ok,"Package was left at the wrong door, I never received it - my burger order in Delhi",negative,Delivery,"Wrong delivery location, never received order"
+1107,20-01-2024,app_store_review,2.0,ok,Order marked delivered but nothing arrived at my place. This is the first time.,negative,Delivery,Order marked delivered but nothing arrived at my place
+1325,28-01-2024,app_store_review,2.0,ok,"I was charged twice for the same order, please refund the extra amount (order #700056)",negative,Billing,"Duplicate charge for same order, requesting refund"
+2566,26-03-2024,app_store_review,1.0,ok,App crashed during payment and then it still deducted money from my card,negative,App Bug,App crashed during payment and deducted money
+1939,05-02-2024,app_store_review,1.0,ok,The store staff was friendly when I picked up my order Agent Vikram was handling it.,positive,Staff/Support,Friendly store staff handled order pickup
+2287,04-03-2024,support_ticket,1.0,ok,Food was spilled all over the bag when it reached me - my fruits order in Mumbai,negative,Delivery,Order arrived with spilled food in the bag
+2756,27-02-2024,survey_comment,2.0,ok,App keeps crashing every time I open the cart - my groceries order in Mumbai,negative,App Bug,App crashes every time I open the cart
+1538,24-02-2024,support_ticket,2.0,ok,Why is there a service fee I never agreed to on my bill (order #175231),negative,Billing,Unwanted service fee on bill without consent
+1309,16-01-2024,survey_comment,2.0,ok,"I was charged twice for the same order, please refund the extra amount - my fruits order in Kolkata",negative,Billing,Customer was charged twice for the same order
+2320,24-02-2024,survey_comment,,no_rating,Nobody from support replied to my three emails (order #235715),negative,Staff/Support,Support failed to respond to multiple emails
+2064,24-01-2024,support_ticket,3.0,ok,Notifications stopped working after the update Agent Anil was handling it.,negative,App Bug,Notifications stopped working after the update
+2037,05-03-2024,support_ticket,2.0,ok,Food was spilled all over the bag when it reached me Agent Arjun was handling it.,negative,Delivery,Order arrived with spilled food in the bag
+2491,01-01-2024,survey_comment,1.0,ok,Driver could not find my building and just cancelled!!!!,negative,Delivery,Driver cancelled order due to navigation issues
+2632,06-01-2024,survey_comment,3.0,ok,test test test ignore,neutral,Other,Customer provided nonsensical feedback
+1659,16-03-2024,survey_comment,1.0,ok,The store staff was friendly when I picked up my order - my pizza order in Bangalore,positive,Staff/Support,Friendly store staff when picking up order
+2011,unknown,app_store_review,,no_rating,Delivery person was rude and threw the bag on the floor Agent Arjun was handling it.,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1624,17-03-2024,app_store_review,2.0,ok,APP KEEPS CRASHING EVERY TIME I OPEN THE CART,negative,App Bug,App crashes every time I open the cart
+1143,08-02-2024,survey_comment,,no_rating,LOGIN BUTTON DOES NOTHING ON THE LATEST UPDATE. THIS IS THE FOURTH TIME.,negative,App Bug,Latest update broke login button again
+2065,02-06-2024,support_ticket,2.0,ok,"Items were missing from my delivery, got only half the order (order #387150)",negative,Delivery,"Missing items in delivery, only half of order received"
+2111,17-01-2024,support_ticket,5.0,ok,"Great experience overall, food always fresh!!!!",positive,Other,Customer had a great experience with fresh food.
+2338,09-03-2024,support_ticket,,no_rating,App keeps crashing every time I open the cart,negative,App Bug,App crashes every time I open the cart
+2271,14-03-2024,app_store_review,5.0,ok,"Great experience overall, food always fresh (order #785072)",positive,Other,Customer had a great experience with fresh food delivery
+1070,unknown,app_store_review,2.0,ok,Chat support gave me copy paste answers that did not help Agent Anil was handling it.,negative,Staff/Support,Chat support was unhelpful with copy-paste answers.
+1118,unknown,survey_comment,3.0,ok,The support agent was very helpful and solved my issue quickly (order #891083),positive,Staff/Support,Support agent was helpful and solved issue quickly
+1565,16-02-2024,app_store_review,2.0,ok,App keeps crashing every time I open the cart (order #854701),negative,App Bug,App crashes every time I open the cart
+1514,10-03-2024,support_ticket,2.0,ok,Order marked delivered but nothing arrived at my place - my thali order in Chennai,negative,Delivery,Order not received despite marked as delivered
+2794,unknown,support_ticket,,no_rating,Delivery persooon was rude and threw the bag on the floor. This is the fourth time..,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1586,23-03-2024,app_store_review,4.0,ok,"Love this app, ordering is so smooth and fast - my burger order in Pune",positive,Other,Customer had a smooth and fast ordering experience
+1749,12-03-2024,support_ticket,,no_rating,"Super easy to use and quick checkout, well done team (order #813213)",positive,Other,User found QuickCart easy to use and checkout process quick
+2052,07-02-2024,support_ticket,2.0,ok,Login button does nothing on the latest update,negative,App Bug,Login button not working after latest update
+2362,01-02-2024,survey_comment,,no_rating,The support agent was very helpful and solved my issue quickly Agent Priya was handling it.,positive,Staff/Support,Support agent was very helpful and solved issue quickly
+1481,unknown,survey_comment,,no_rating,The store staff was friendly when I picked up my order. This is the third time.!!!!,negative,Staff/Support,Friendly staff but had to pick up order three times
+1084,26-03-2024,survey_comment,3.0,ok,"Cannot add address, the save button is greyed out Agent Neha was handling it.",negative,App Bug,Save button is greyed out when adding address
+1245,11-02-2024,support_ticket,2.0,ok,Login button does nothing on the latest update. This is the fourth time.,negative,App Bug,Login button not working after latest update
+2099,09-03-2024,support_ticket,,no_rating,"Super easy to use and quick checkout, well done team. This is the third time.",positive,Other,Customer praises ease of use and quick checkout process
+1463,24-01-2024,support_ticket,4.0,ok,"Love this app, ordering is so smooth and fast",positive,Other,Customer loves the app's smooth and fast ordering process
+1849,26-03-2024,support_ticket,2.0,ok,Login button does nothing on the latest update - my pizza order in Hyderabad,negative,App Bug,Login button not working after latest update
+1160,15-03-2024,support_ticket,,no_rating,"Love this app, ordering is so smooth and fast (order #432427)",positive,Other,Customer is satisfied with the app's ordering process
+1395,22-01-2024,support_ticket,2.0,ok,Driver could not find my building and just cancelled - my pizza order in Chennai,negative,Delivery,Driver cancelled pizza order in Chennai due to navigation issues
+2030,01-01-2024,survey_comment,2.0,ok,Payment failed but money got deducted from my account Agent Neha was handling it.,negative,Billing,Payment failed with unauthorized account deduction
+1406,04-01-2024,survey_comment,2.0,ok,Payment failed but money got deducted from my account. This is the fourth time.,negative,Billing,Payment failed with money deducted from account
+2175,unknown,support_ticket,1.0,ok,My order arrived almost an hour late and the food was cold. This is the first time.,negative,Delivery,Order arrived late and food was cold.
+1193,unknown,support_ticket,2.0,ok,Payment failed but money got deducted from my account. This is the second time.!!!!,negative,Billing,Payment failed and money was deducted twice
+1281,05-03-2024,survey_comment,4.0,ok,"Love this app, ordering is so smooth and fast (order #349736)",positive,Other,Customer is satisfied with the app's ordering process
+1527,15-02-2024,app_store_review,,no_rating,Notifications stopped working after the update - my milk order in Kolkata,negative,App Bug,Notifications stopped working after the update
+2241,20-03-2024,survey_comment,,no_rating,"Five stars, the app is fantastic and reliable (order #687119)",positive,Other,Customer is very satisfied with the app's reliability
+1784,06-01-2024,support_ticket,1.0,ok,Login button does nothing on the latest update (order #822494),negative,App Bug,Login button does not work after latest update
+1977,07-01-2024,support_ticket,1.0,ok,Customer care kept me on hold for 40 minutes then disconnected Agent Rahul was handling it.,negative,Staff/Support,Customer care had a poor support experience
+2014,06-03-2024,app_store_review,4.0,ok,"Five stars, the app is fantastic and reliable (order #840530)",positive,Other,Customer is very satisfied with the app's reliability
+2136,24-02-2024,support_ticket,2.0,ok,"I was charged twice for the same order, please refund the extra amount - my fruits order in Mumbai",negative,Billing,Customer was charged twice for the same order
+2360,03-01-2024,app_store_review,3.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price (order #294735),negative,Billing,"Coupon failed to apply at checkout, paid full price"
+2200,unknown,app_store_review,3.0,ok,"Double deduction on my card for order, need this reversed asap (order #493335)",negative,Billing,Double deduction on card for order needs reversal
+2045,unknown,support_ticket,,no_rating,App keeps crashing every time I open the cart (order #696053),negative,App Bug,App crashes every time I open the cart
+1442,15-02-2024,app_store_review,1.0,ok,Nobody from support replied to my three emails - my milk order in Hyderabad,negative,Staff/Support,Support failed to respond to multiple emails
+1422,12-03-2024,support_ticket,1.0,ok,Customer care kept me on hold for 40 minutes then disconnected Agent Meera was handling it.,negative,Staff/Support,Customer care had a poor support experience
+1802,09-01-2024,survey_comment,5.0,ok,"SUPER EASY TO USE AND QUICK CHECKOUT, WELL DONE TEAM",positive,Other,Easy to use and quick checkout process
+2433,10-01-2024,survey_comment,3.0,ok,The store staff was friendly when I picked up my order. This is the fourth time.,negative,Delivery,Fourth delivery attempt failed
+1241,02-07-2024,survey_comment,2.0,ok,Payment failed but money got deducted from my account - my thali order in Hyderabad,negative,Billing,Payment failed with unauthorized account deduction
+2232,23-02-2024,survey_comment,1.0,ok,CHAT SUPPORT GAVE ME COPY PASTE ANSWERS THAT DID NOT HELP,negative,Staff/Support,Chat support gave unhelpful copy-paste answers
+1487,05-02-2024,app_store_review,2.0,ok,The invoice amount does not match what the app showed me. This is the second time.,negative,Billing,"Invoice amount mismatch, second time it happened"
+2197,12-03-2024,support_ticket,2.0,ok,Chat support gave me copy paste answers that did not help. This is the second time.,negative,Staff/Support,Chat support unhelpful with copy-paste answers
+2341,07-03-2024,support_ticket,5.0,ok,"Great experience overall, food always fresh - my burger order in Delhi",positive,Other,Customer had a great experience with fresh food delivery
+1577,02-01-2024,support_ticket,1.0,ok,Chat support gave me copy paste answers that did not help (order #363592),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+2438,15-01-2024,survey_comment,,no_rating,"Cannot add address, the save button is greyed out - my thali order in Kolkata",negative,App Bug,Save button is greyed out for address addition
+1171,unknown,survey_comment,2.0,ok,Food was spilled all over the bag when it reached me - my thali order in Pune,negative,Delivery,Food was spilled in the delivery bag upon arrival
+1573,17-02-2024,survey_comment,5.0,ok,"Super easy to use and quick checkout, well done team Agent Meera was handling it.!!!!",positive,Staff/Support,Customer praises ease of use and checkout process
+1833,01-09-2024,app_store_review,2.0,ok,Food was spilled all over the bag when it reached me Agent Neha was handling it.,negative,Delivery,Food was spilled in the delivery bag
+1775,03-09-2024,app_store_review,5.0,ok,"Great experience overall, food always fresh (order #125918)!!!!",positive,Other,Customer had a great experience with fresh food delivery
+2209,01-12-2024,app_store_review,1.0,ok,The invoice amount does not match what the app showed me Agent Anil was handling it.!!!!,negative,Billing,Invoice amount mismatch with app display
+1676,unknown,app_store_review,1.0,ok,"Cannot add address, the save button is greyed out (order #840255)",negative,App Bug,Save button is greyed out when adding address
+1687,unknown,survey_comment,2.0,ok,Delivery person was rude and threw the bag on the floor. This is the first time.,negative,Delivery,Delivery person was rude and threw the bag on the floor.
+1352,unknown,survey_comment,3.0,ok,"AVERAGE EXPERIENCE, COULD BE BETTER",negative,Other,Customer had an average experience that could be improved
+2503,unknown,app_store_review,4.0,ok,"Fantastic service, only took two hours for cold food, amazing!!!!",negative,Delivery,"Order arrived cold, took two hours"
+1618,unknown,survey_comment,1.0,ok,Driver could not find my building and just cancelled (order #237606),negative,Delivery,Driver cancelled order due to building not found
+2450,01-12-2024,support_ticket,2.0,ok,Looogin button does nothing on the latest update,negative,App Bug,Login button does not work after latest update
+1064,unknown,app_store_review,3.0,ok,Search bar shows no results even for items that exist (order #301939),negative,App Bug,Search bar not showing results for existing items
+1976,23-01-2024,survey_comment,,no_rating,DELIVERY PERSON WAS RUDE AND THREW THE BAG ON THE FLOOR - MY SUSHI ORDER IN MUMBAI,negative,Delivery,Delivery person was rude and threw the order on the floor
+1181,unknown,support_ticket,4.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #401602)",positive,Delivery,Customer had a positive delivery experience in their city
+2306,21-03-2024,survey_comment,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #851807)",positive,Delivery,Customer had a positive delivery experience in their city
+1919,06-03-2024,app_store_review,,no_rating,Got charged for a subscription I cancelled last month. This is the third time.,negative,Billing,"Charged for cancelled subscription, third time it happened"
+1087,28-03-2024,survey_comment,,no_rating,"Five stars, the app is fantastic and reliable - my milk order in Chennai",positive,Other,Customer is satisfied with the app and delivery
+2255,02-09-2024,app_store_review,2.0,ok,App stuck on loading screen for 5 minutes then closed - my thali order in Bangalore,negative,App Bug,"App crashed while loading, lost order in Bangalore"
+1965,11-01-2024,support_ticket,3.0,ok,Got charged for a subscription I cancelled last month (order #434064),negative,Billing,Charged for cancelled subscription last month
+1647,05-03-2024,app_store_review,5.0,ok,"Love this app, ordering is so smooth and fast. This is the third time.",positive,Other,Customer is satisfied with the app's performance and speed.
+2006,05-01-2024,app_store_review,1.0,ok,"I was charged twice for the same order, please refund the extra amount Agent Anil was handling it.",negative,Billing,Customer was charged twice for the same order
+1385,10-03-2024,support_ticket,2.0,ok,My order arrived almost an hour late and the food was cold - my burger order in Mumbai,negative,Delivery,Order arrived late and food was cold in Mumbai
+1698,07-02-2024,survey_comment,3.0,ok,The store staff was friendly when I picked up my order - my thali order in Pune!!!!,positive,Staff/Support,Friendly store staff during pickup in Pune
+1116,28-01-2024,support_ticket,2.0,ok,App stuck on loading screen for 5 minutes then closed,negative,App Bug,App crashed while stuck on loading screen
+2381,17-02-2024,app_store_review,1.0,ok,Notifications stopped working after the update - my milk order in Bangalore,negative,App Bug,Notifications stopped working after the update
+1177,unknown,survey_comment,1.0,ok,The store staff was friendly when I picked up my order (order #119857),positive,Staff/Support,Friendly store staff during order pickup
+1059,25-02-2024,app_store_review,2.0,ok,Why is there a service fee I never agreed to on my bill Agent Sana was handling it.,negative,Billing,Unwanted service fee on bill without consent
+2166,21-01-2024,support_ticket,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #406533)",positive,Delivery,Customer had a positive delivery experience in their city
+1970,25-02-2024,app_store_review,,no_rating,The support agent was very helpful and solved my issue quickly - my thali order in Chennai,positive,Staff/Support,Support agent was very helpful and solved issue quickly
+2628,unknown,survey_comment,1.0,ok,asdkjfh askjdfh kjsdf,neutral,Other,Feedback is unclear and does not contain any relevant information.
+1651,12-03-2024,survey_comment,1.0,ok,"My refund still hasn't come after 10 days, this is ridiculous - my fruits order in Kolkata",negative,Billing,Refund not received after 10 days
+1238,11-02-2024,app_store_review,,no_rating,The map screen freezes and I cannot place an order (order #865618)!!!!,negative,App Bug,"Map screen freezes, cannot place order"
+2404,14-01-2024,survey_comment,1.0,ok,"My refund still hasn't come after 10 days, this is ridiculous. This is the second time.",negative,Billing,"Refund not received after 10 days, second time"
+1131,02-01-2024,app_store_review,5.0,ok,"GREAT EXPERIENCE OVERALL, FOOD ALWAYS FRESH",positive,Other,Customer had a great experience with fresh food
+1096,27-02-2024,support_ticket,,no_rating,Notifications stopped working after the update. This is the third time.,negative,App Bug,Notifications stopped working after the update.
+1707,17-01-2024,app_store_review,5.0,ok,"Love this app, ordering is so smooth and fast (order #948450)",positive,Other,Customer loves the app's smooth and fast ordering process
+2484,15-03-2024,support_ticket,3.0,ok,"IT IS OKAY, NOTHING SPECIAL",neutral,Other,Customer found experience unremarkable and average
+2208,01-02-2024,app_store_review,,no_rating,Chat support gave me copy paste answers that did not help. This is the first time.,negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1731,01-10-2024,support_ticket,5.0,ok,"Great experience overall, food always fresh - my groceries order in Pune",positive,Other,Customer had a great experience with their groceries order
+1686,10-01-2024,support_ticket,1.0,ok,Driver could not find my building and just cancelled (order #558600),negative,Delivery,Driver cancelled order due to building not found
+2380,23-01-2024,app_store_review,4.0,ok,"Super easy to use and quick checkout, well done team. This is the fourth time.",positive,Other,Customer praises ease of use and quick checkout process
+2465,02-03-2024,survey_comment,2.0,ok,Delivery person was rude and threw the bag on the floor (order #688450),negative,Delivery,Delivery person was rude and threw the bag on the floor
+2502,04-03-2024,app_store_review,4.0,ok,"Fantastic service, only took two hours for cold food, amazing",positive,Delivery,"Order arrived cold, took two hours"
+1412,13-03-2024,survey_comment,3.0,ok,Waited two hours and the order was finally cancelled by the app (order #421549),negative,App Bug,Order cancellation failed due to app issue
+1765,06-01-2024,survey_comment,,no_rating,Noootifications stopped working after the update (order #131127),negative,App Bug,Notifications stopped working after the update
+2268,08-03-2024,app_store_review,2.0,ok,MY ORDER ARRIVED ALMOST AN HOUR LATE AND THE FOOD WAS COLD,negative,Delivery,Order arrived late and food was cold
+1124,01-11-2024,survey_comment,3.0,ok,Food was spilled all over the bag when it reached me. This is the fourth time.,negative,Delivery,Received damaged order due to poor delivery handling
+1598,15-01-2024,support_ticket,,no_rating,Delivery person was rude and threw the bag on the floor Agent Priya was handling it.!!!!,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1861,05-01-2024,support_ticket,3.0,ok,Chat support gave me copy paste answers that did not help (order #638512),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1024,19-03-2024,support_ticket,1.0,ok,Waited two hours and the order was finally cancelled by the app (order #411120),negative,App Bug,Order cancellation failed due to app issue
+2198,25-01-2024,app_store_review,1.0,ok,The map screen freezes and I cannot place an order (order #731160),negative,App Bug,"Map screen freezes, cannot place order"
+2367,06-02-2024,app_store_review,1.0,ok,The support agent was very helpful and solved my issue quickly (order #223384),positive,Staff/Support,Support agent was helpful and solved issue quickly
+1434,20-01-2024,app_store_review,3.0,ok,Chat support gave me copy paste answers that did not help - my thali order in Pune,negative,Staff/Support,Chat support unhelpful with copy-paste answers
+2002,17-03-2024,app_store_review,,no_rating,The new version drains my battery so fast (order #652150),negative,App Bug,New version causes battery drain issues
+1462,15-03-2024,app_store_review,1.0,ok,Driver could not find my building and just cancelled (order #318877),negative,Delivery,Driver cancelled order due to building not found
+2403,28-01-2024,survey_comment,,no_rating,Coupon SAVE50 did not apply at checkout and I paid full price - my fruits order in Mumbai,negative,Billing,"Coupon failed to apply at checkout, paid full price"
+2153,21-01-2024,survey_comment,1.0,ok,Why is there a service fee I never agreed to on my bill - my pizza order in Delhi,negative,Billing,Unwanted service fee on bill for pizza order
+1953,07-03-2024,app_store_review,,no_rating,Chat support gave me copy paste answers that did not help (order #784219),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+2456,01-03-2024,survey_comment,2.0,ok,Notifications stopped working after the update (order #144003),negative,App Bug,Notifications stopped working after the update
+2094,24-03-2024,survey_comment,5.0,ok,"FIVE STARS, THE APP IS FANTASTIC AND RELIABLE - MY PIZZA ORDER IN BANGALORE",positive,Other,Customer had a positive experience with the app
+1859,unknown,support_ticket,2.0,ok,DRIVER COULD NOT FIND MY BUILDING AND JUST CANCELLED,negative,Delivery,Driver failed to deliver order due to navigation issues
+2125,25-01-2024,support_ticket,3.0,ok,oook i guess,negative,Other,Customer is unhappy with the overall experience
+1251,26-01-2024,survey_comment,2.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #245998),positive,Staff/Support,Customer service agent handled complaint well
+1365,17-01-2024,support_ticket,1.0,ok,My order arrived almost an hour late and the food was cold. This is the fourth time.,negative,Delivery,Order arrived late and food was cold
+2156,24-01-2024,app_store_review,,no_rating,"Package was left at the wrong door, I never received it!!!!",negative,Delivery,Package was left at the wrong door
+1899,21-03-2024,survey_comment,5.0,ok,"LOVE THIS APP, ORDERING IS SO SMOOTH AND FAST (ORDER #907526)",positive,Other,Customer loves the app's smooth and fast ordering process
+1732,06-01-2024,support_ticket,,no_rating,The new version drains my battery so fast Agent Priya was handling it.,negative,App Bug,New version causes battery drain issues
+2160,10-02-2024,app_store_review,4.0,ok,"Five stars, the app is fantastic and reliable Agent Arjun was handling it.",positive,Staff/Support,Customer service agent handled issue effectively and reliably
+2389,14-02-2024,support_ticket,1.0,ok,The invoice amount does not match what the app showed me. This is the fourth time.,negative,Billing,Invoice amount mismatch with app display
+1630,unknown,survey_comment,2.0,ok,The new version drains my battery so fast Agent Sana was handling it.,negative,App Bug,New version causes battery drain issues
+2116,05-03-2024,app_store_review,5.0,possible_mismatch,"Best delivery service in my city, never had an issue - my thali order in Chennai",positive,Delivery,Customer had a positive delivery experience in Chennai
+1154,12-02-2024,survey_comment,3.0,ok,"Double deduction on my card for order, need this reversed asap (order #170499)",negative,Billing,Double deduction on card for order needs reversal
+1192,17-02-2024,survey_comment,4.0,ok,"Super easy to use and quick checkout, well done team Agent Meera was handling it.",positive,Staff/Support,Agent Meera provided good customer service experience
+1604,unknown,survey_comment,2.0,ok,Order marked delivered but nooothing arrived at my place (order #772465),negative,Delivery,Order marked delivered but nothing arrived at my place
+2371,02-09-2024,support_ticket,4.0,ok,"Great experience overall, food always fresh. This is the first time.",positive,Other,Customer had a great experience with fresh food.
+1293,13-02-2024,support_ticket,5.0,ok,"Great experience overall, food always fresh - my sushi order in Bangalore",positive,Other,Customer had a great experience with their sushi order
+2278,unknown,support_ticket,2.0,ok,Delivery persooon was rude and threw the bag on the floor. This is the second time.,negative,Delivery,Delivery person was rude and threw the bag on the floor.
+1401,04-02-2024,survey_comment,3.0,ok,"My refund still hasn't come after 10 days, this is ridiculous Agent Neha was handling it.",negative,Billing,Refund not received after 10 days
+2417,25-03-2024,support_ticket,1.0,ok,Chat support gave me copy paste answers that did not help - my groceries order in Hyderabad,negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1321,24-02-2024,survey_comment,,no_rating,"Five stars, the app is fantastic and reliable. This is the second time.",positive,App Bug,App crashed twice but user still gives high praise
+1389,16-02-2024,survey_comment,,no_rating,The support agent was very helpful and solved my issue quickly (order #173199),positive,Staff/Support,Support agent was very helpful and solved issue quickly
+2299,unknown,survey_comment,,no_rating,Login button does nothing on the latest update (order #350404),negative,App Bug,Login button does not work after latest update
+2078,27-01-2024,survey_comment,3.0,ok,App keeps crashing every time I open the cart (order #863559),negative,App Bug,App crashes every time I open the cart
+1819,01-01-2024,survey_comment,,no_rating,Search bar shows no results even for items that exist,negative,App Bug,Search bar not showing results for existing items
+2499,01-01-2024,survey_comment,5.0,ok,"Super easy to use and quick checkout, well done team (order #389733)",positive,Other,Customer praises ease of use and quick checkout
+1590,18-03-2024,support_ticket,3.0,ok,Got charged for a subscription I cancelled last month - my pizza order in Bangalore,negative,Billing,Charged for cancelled subscription and pizza order
+1776,04-01-2024,app_store_review,5.0,ok,"Five stars, the app is fantastic and reliable. This is the first time.",positive,App Bug,First-time app crash reported with positive overall review
+1387,07-01-2024,survey_comment,,no_rating,"Items were missing from my delivery, got only half the order (order #331512)",negative,Delivery,"Missing items in delivery, only received half the order"
+1503,unknown,app_store_review,1.0,ok,Waited two hours and the order was finally cancelled by the app. This is the first time.,negative,App Bug,Order cancellation failed after two hours of waiting
+1022,27-01-2024,support_ticket,2.0,ok,Driver could not find my building and just cancelled - my groceries order in Pune,negative,Delivery,Driver cancelled order due to inability to find building
+2240,11-01-2024,survey_comment,2.0,ok,"Cannot add address, the save button is greyed out - my sushi order in Bangalore",negative,App Bug,Save button is greyed out when adding address
+1296,01-03-2024,survey_comment,2.0,ok,Notifications stopped working after the update,negative,App Bug,Notifications stopped working after the update
+1611,04-03-2024,support_ticket,,no_rating,"Best delivery service in my city, never had an issue (order #771670)",positive,Delivery,Customer had a positive delivery experience in their city
+2152,08-02-2024,app_store_review,,no_rating,"Love this app, ordering is so smooth and fast Agent Vikram was handling it.",positive,Staff/Support,Customer had a positive experience with Agent Vikram
+1224,03-06-2024,survey_comment,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well - my milk order in Delhi,positive,Staff/Support,Customer service agent handled complaint well
+1129,17-02-2024,app_store_review,2.0,ok,DELIVERY PERSON WAS RUDE AND THREW THE BAG ON THE FLOOR (ORDER #996840),negative,Delivery,Delivery person was rude and threw the bag on the floor
+1491,20-03-2024,support_ticket,5.0,ok,"Love this app, ordering is so smooth and fast (order #127470)",positive,Other,Customer loves the app's smooth and fast ordering process
+1855,13-02-2024,survey_comment,5.0,ok,"Super easy to use and quick checkout, well done team (order #367352)",positive,Other,Easy to use and quick checkout process
+2090,14-02-2024,support_ticket,5.0,ok,"Five stars, the app is fantastic and reliable Agent Priya was handling it.",positive,Staff/Support,Agent Priya provided good customer service support
+2390,18-02-2024,support_ticket,2.0,ok,My order arrived almost an hour late and the food was cold (order #173693),negative,Delivery,Order arrived late and food was cold
+2454,26-02-2024,support_ticket,1.0,ok,"Package was left at the wrong door, I never received it - my milk order in Pune",negative,Delivery,"Order was delivered to wrong door, never received"
+1614,12-02-2024,app_store_review,,no_rating,Customer care kept me on hold for 40 minutes then disconnected - my biryani order in Bangalore!!!!,negative,Staff/Support,Customer care had a poor support experience
+2060,02-11-2024,survey_comment,1.0,ok,Food was spilled all over the bag when it reached me Agent Meera was handling it.,negative,Delivery,Food was spilled in the delivery bag.
+1641,17-03-2024,app_store_review,1.0,possible_mismatch,Thank yooou to the agent Priya who handled my complaint so well (order #807905),positive,Staff/Support,Customer praised agent Priya's complaint handling
+2387,09-01-2024,support_ticket,1.0,ok,"Cannot add address, the save button is greyed out. This is the second time.",negative,App Bug,App has a greyed-out save button for address
+2033,19-01-2024,support_ticket,2.0,ok,App keeps crashing every time I open the cart (order #883785),negative,App Bug,App crashes every time I open the cart
+1014,03-01-2024,app_store_review,2.0,ok,"Package was left at the wrong door, I never received it (order #899550)!!!!",negative,Delivery,Order was left at the wrong door
+1911,08-01-2024,support_ticket,,no_rating,"Best delivery service in my city, never had an issue (order #251141)",positive,Delivery,Customer had a positive delivery experience in their city
+1856,23-03-2024,app_store_review,3.0,ok,Payment failed but money got deducted from my account (order #868265),negative,Billing,Payment failed with unauthorized account deduction
+1349,03-12-2024,support_ticket,,no_rating,Driver could not find my building and just cancelled,negative,Delivery,Driver failed to deliver order due to navigation issues
+1581,02-03-2024,support_ticket,2.0,ok,Noootifications stopped working after the update,negative,App Bug,Notifications stopped working after the update
+2280,13-01-2024,survey_comment,4.0,ok,"Great experience overall, food always fresh - my biryani order in Pune",positive,Other,Customer had a great experience with QuickCart
+2309,27-03-2024,support_ticket,3.0,ok,Notifications stopped working after the update Agent Meera was handling it.!!!!,negative,App Bug,Notifications stopped working after the update
+1345,17-03-2024,support_ticket,1.0,ok,The store staff was friendly when I picked up my order. This is the second time.,negative,Delivery,Second time order was not delivered correctly
+2407,19-02-2024,survey_comment,,no_rating,"I was charged twice for the same order, please refund the extra amount - my biryani order in Mumbai",negative,Billing,Customer was charged twice for the same order
+1629,03-02-2024,support_ticket,2.0,ok,The invoice amount does not match what the app showed me Agent Rahul was handling it.,negative,Billing,Invoice amount mismatch with app display
+1308,unknown,support_ticket,2.0,ok,Search bar shows no results even for items that exist - my fruits order in Chennai,negative,App Bug,Search bar not showing results for existing items
+1292,07-03-2024,app_store_review,1.0,ok,Waited two hours and the order was finally cancelled by the app (order #393366),negative,App Bug,Order cancellation failed due to app issue
+2274,04-01-2024,support_ticket,5.0,ok,"Super easy to use and quick checkout, well done team (order #400353)",positive,Other,Easy to use and quick checkout process
+2410,07-01-2024,support_ticket,1.0,ok,Food was spilled all over the bag when it reached me (order #999601),negative,Delivery,Order arrived with spilled food in the bag
+1439,05-01-2024,app_store_review,2.0,ok,MY ORDER ARRIVED ALMOST AN HOUR LATE AND THE FOOD WAS COLD AGENT RAHUL WAS HANDLING IT.,negative,Delivery,Order arrived late and food was cold.
+2249,12-02-2024,support_ticket,1.0,ok,"Items were missing from my delivery, got only half the order (order #570253)",negative,Delivery,"Missing items in delivery, only received half the order"
+1285,06-03-2024,support_ticket,1.0,ok,"Package was left at the wrong door, I never received it - my sushi order in Bangalore",negative,Delivery,Order was delivered to wrong door in Bangalore
+2139,21-02-2024,app_store_review,5.0,possible_mismatch,"BEST DELIVERY SERVICE IN MY CITY, NEVER HAD AN ISSUE (ORDER #660972)",positive,Delivery,Excellent delivery service with no issues
+1122,14-03-2024,app_store_review,2.0,ok,My order arrived almost an hour late and the food was cold - my sushi order in Pune,negative,Delivery,Order arrived late and food was cold
+2498,02-03-2024,survey_comment,,no_rating,"Best delivery service in my city, never had an issue Agent Rahul was handling it.",positive,Staff/Support,Agent Rahul handled delivery service issue effectively
+2077,11-02-2024,app_store_review,3.0,ok,Food was spilled all over the bag when it reached me (order #909289),negative,Delivery,Order arrived with spilled food in the bag
+1237,unknown,support_ticket,2.0,ok,"Package was left at the wrong door, I never received it - my thali order in Hyderabad",negative,Delivery,"Order was delivered to wrong door, not received"
+2605,06-01-2024,survey_comment,,no_rating,Do you have any job openings for delivery partners in Pune,neutral,Other,Inquiry about delivery partner job openings in Pune
+1375,02-01-2024,app_store_review,2.0,ok,App stuck on loading screen for 5 minutes then closed (order #588983),negative,App Bug,App crashed while loading screen for 5 minutes
+2049,01-04-2024,support_ticket,,no_rating,Got charged for a subscription I cancelled last month. This is the first time.,negative,Billing,Charged for cancelled subscription with no explanation
+2016,19-03-2024,support_ticket,5.0,ok,"FIVE STARS, THE APP IS FANTASTIC AND RELIABLE AGENT SANA WAS HANDLING IT.",positive,Staff/Support,Customer service agent Sana was helpful and reliable.
+1564,unknown,survey_comment,1.0,ok,The invoice amount does not match what the app showed me Agent Sana was handling it.,negative,Billing,Invoice amount mismatch with app display
+1133,23-03-2024,app_store_review,3.0,ok,Login button does nothing on the latest update - my biryani order in Bangalore,negative,App Bug,Login button not working after latest update
+1454,25-03-2024,survey_comment,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #195841)",positive,Delivery,Customer had a positive delivery experience in their city
+1933,15-01-2024,survey_comment,,no_rating,Waited two hours and the order was finally cancelled by the app (order #877293),negative,App Bug,Order cancellation failed due to app issue
+2027,05-01-2024,survey_comment,1.0,ok,The support agent was very helpful and solved my issue quickly - my fruits order in Mumbai,positive,Staff/Support,Support agent was very helpful and solved issue quickly
+2436,21-03-2024,survey_comment,4.0,ok,"Great experience overall, food always fresh. This is the fourth time.",positive,Other,Customer had a great experience with QuickCart
+1033,22-01-2024,survey_comment,2.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price - my pizza order in Bangalore,negative,Billing,Coupon did not apply at checkout for pizza order
+2364,04-02-2024,survey_comment,3.0,ok,The map screen freezes and I cannot place an order (order #859461),negative,App Bug,"Map screen freezes, cannot place order"
+1633,10-03-2024,survey_comment,2.0,ok,The map screen freezes and I cannot place an order Agent Arjun was handling it.,negative,App Bug,"Map screen freezes, preventing order placement"
+1649,15-02-2024,support_ticket,,no_rating,Login button does nothing on the latest update (order #357516),negative,App Bug,Login button does not work after latest update
+1451,02-03-2024,app_store_review,3.0,ok,Customer care kept me on hold for 40 minutes then disconnected - my fruits order in Bangalore!!!!,negative,Staff/Support,Poor customer service with long hold times
+1798,22-03-2024,survey_comment,2.0,ok,The invoice amount does not match what the app showed me (order #115267),negative,Billing,Invoice amount does not match app order total
+1356,unknown,app_store_review,2.0,ok,Food was spilled all over the bag when it reached me (order #966582),negative,Delivery,Order arrived with spilled food in the bag
+1114,12-03-2024,survey_comment,1.0,ok,Payment failed but money got deducted from my account (order #605612),negative,Billing,Payment failed with unauthorized account deduction
+1328,27-02-2024,app_store_review,3.0,ok,Nobody from support replied to my three emails - my groceries order in Pune,negative,Staff/Support,Support failed to respond to multiple emails
+1081,11-03-2024,survey_comment,1.0,ok,Login button does nothing on the latest update - my biryani order in Kolkata,negative,App Bug,Login button not working after latest update
+1011,unknown,survey_comment,,no_rating,"Love this app, ordering is so smooth and fast (order #267753)",positive,Other,Customer loves the app's smooth and fast ordering process
+1943,15-02-2024,survey_comment,3.0,ok,WORKS FINE FOR ME MOST OF THE TIME,neutral,Other,Generally satisfied with QuickCart's performance
+1366,23-01-2024,app_store_review,2.0,ok,Order marked delivered but nothing arrived at my place. This is the fourth time.,negative,Delivery,Order not received despite marked as delivered
+1901,04-01-2024,support_ticket,2.0,ok,"Package was left at the wrong door, I never received it (order #825657)",negative,Delivery,Order was left at the wrong door and not received
+1878,03-08-2024,survey_comment,3.0,ok,"Package was left at the wrong door, I never received it (order #220607)",negative,Delivery,Order was delivered to the wrong door
+1187,15-02-2024,support_ticket,2.0,ok,"CANNOT ADD ADDRESS, THE SAVE BUTTON IS GREYED OUT",negative,App Bug,Save button is greyed out when adding address
+1139,28-02-2024,app_store_review,,no_rating,"Five stars, the app is fantastic and reliable (order #362147)",positive,Other,Customer is very satisfied with the app's reliability
+2409,21-03-2024,app_store_review,,no_rating,"Five stars, the app is fantastic and reliable. This is the fourth time.",positive,App Bug,App crashed multiple times despite being reliable
+1845,02-01-2024,survey_comment,2.0,ok,Nobody from support replied to my three emails - my biryani order in Chennai,negative,Staff/Support,Support failed to respond to multiple emails
+1719,14-01-2024,app_store_review,1.0,ok,"ITEMS WERE MISSING FROM MY DELIVERY, GOT ONLY HALF THE ORDER AGENT NEHA WAS HANDLING IT.",negative,Delivery,"Missing items in delivery, agent Neha was handling it"
+1723,10-02-2024,survey_comment,,no_rating,Login button does nothing on the latest update (order #419736),negative,App Bug,Login button does not work after latest update
+1927,19-02-2024,survey_comment,,no_rating,Got charged for a subscription I cancelled last month (order #409967)!!!!,negative,Billing,Charged for cancelled subscription
+1854,20-03-2024,support_ticket,2.0,ok,Why is there a service fee I never agreed to on my bill (order #973073),negative,Billing,Unwanted service fee on bill without consent
+1636,18-03-2024,survey_comment,3.0,ok,Driver could not find my building and just cancelled. This is the fourth time.,negative,Delivery,Driver cancelled order due to navigation issues.
+2333,17-02-2024,survey_comment,1.0,ok,The new version drains my battery so fast - my groceries order in Hyderabad,negative,App Bug,New version causes battery drain with app crashes
+1650,unknown,support_ticket,3.0,ok,Why is there a service fee I never agreed to on my bill (order #928028),negative,Billing,Unwanted service fee on bill without consent
+1173,15-01-2024,app_store_review,2.0,ok,"I was charged twice for the same order, please refund the extra amount (order #449218)",negative,Billing,"Charged twice for the same order, requesting a refund"
+1787,03-02-2024,survey_comment,1.0,ok,"Cannot add address, the save button is greyed out (order #107804)",negative,App Bug,Save button is greyed out when adding address
+1730,28-01-2024,support_ticket,,no_rating,"Five stars, the app is fantastic and reliable - my milk order in Hyderabad",positive,Other,Customer is satisfied with the app and their order
+2238,28-02-2024,app_store_review,2.0,ok,Notifications stopped working after the update Agent Vikram was handling it.,negative,App Bug,Notifications stopped working after the update
+1456,unknown,support_ticket,1.0,ok,The new version drains my battery so fast - my biryani order in Bangalore,negative,App Bug,New version causes battery drain issues
+1020,28-03-2024,support_ticket,1.0,ok,The map screen freezes and I cannot place an order Agent Vikram was handling it.,negative,App Bug,"Map screen freezes, cannot place order"
+1616,27-01-2024,app_store_review,5.0,ok,"GREAT EXPERIENCE OVERALL, FOOD ALWAYS FRESH AGENT VIKRAM WAS HANDLING IT.",positive,Staff/Support,Customer had a positive experience with agent Vikram.
+2183,12-03-2024,support_ticket,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #523709),positive,Staff/Support,Customer service agent handled complaint well
+2264,unknown,support_ticket,3.0,ok,Chat suppooort gave me copy paste answers that did not help - my sushi order in Kolkata,negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1105,26-01-2024,support_ticket,5.0,ok,"Five stars, the app is fantastic and reliable (order #251716)",positive,Other,Customer is very satisfied with the app's reliability
+2783,24-02-2024,survey_comment,1.0,ok,The store staff was friendly when I picked up my order (order #413048),positive,Staff/Support,Friendly store staff during order pickup
+1317,25-01-2024,app_store_review,2.0,ok,Nobody from support replied to my three emails Agent Rahul was handling it.,negative,Staff/Support,Support agent unresponsive to customer emails
+2353,25-02-2024,app_store_review,3.0,ok,The new version drains my battery so fast - my milk order in Kolkata,negative,App Bug,New version causes battery drain with app crashes
+1044,03-05-2024,app_store_review,2.0,ok,"Package was left at the wrong door, I never received it Agent Neha was handling it.",negative,Delivery,"Package was left at the wrong door, not delivered"
+1333,21-01-2024,app_store_review,,no_rating,Why is there a service fee I never agreed to on my bill Agent Anil was handling it.,negative,Billing,Unwanted service fee on bill with poor customer service
+1342,04-02-2024,app_store_review,2.0,ok,Login button does nothing on the latest update (order #122977),negative,App Bug,Login button not working after latest update
+2113,unknown,support_ticket,2.0,ok,The support agent was very helpful and solved my issue quickly - my milk order in Pune,positive,Staff/Support,Support agent was helpful and solved issue quickly
+2168,01-03-2024,support_ticket,1.0,ok,Waited two hours and the order was finally cancelled by the app. This is the fourth time.!!!!,negative,App Bug,Order cancelled due to app issues for the fourth time
+1010,unknown,support_ticket,1.0,ok,Search bar shows no results even for items that exist Agent Sana was handling it.,negative,App Bug,Search bar not showing results for existing items
+1747,17-03-2024,survey_comment,2.0,ok,The store staff was friendly when I picked up my order (order #372235),positive,Staff/Support,Friendly store staff during order pickup
+1826,unknown,survey_comment,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #228864)",positive,Delivery,Excellent delivery service with no issues
+1579,unknown,support_ticket,5.0,ok,"Great experience overall, food always fresh (order #348636)",positive,Other,Customer had a great experience with fresh food delivery
+1211,11-01-2024,app_store_review,2.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price. This is the fourth time.,negative,Billing,"Coupon failed to apply at checkout, paid full price"
+2169,16-02-2024,survey_comment,,no_rating,App stuck on loading screen for 5 minutes then closed. This is the first time.,negative,App Bug,App crashed on loading screen for 5 minutes
+2225,13-01-2024,support_ticket,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #962392)!!!!",positive,Delivery,Excellent delivery service with no issues reported
+1460,03-01-2024,support_ticket,3.0,ok,THE NEW VERSION DRAINS MY BATTERY SO FAST. THIS IS THE FIRST TIME.,negative,App Bug,New version causes fast battery drain
+1052,06-01-2024,app_store_review,1.0,ok,The store staff was friendly when I picked up my order (order #773971),positive,Staff/Support,Friendly store staff during order pickup
+2010,06-03-2024,app_store_review,2.0,ok,"I was charged twice for the same order, please refund the extra amount (order #958311)",negative,Billing,Customer was charged twice for the same order
+1455,unknown,survey_comment,2.0,ok,Driver could not find my building and just cancelled (order #343977),negative,Delivery,Driver cancelled order due to navigation issues
+1457,28-03-2024,app_store_review,2.0,ok,Nobody from support replied to my three emails - my sushi order in Bangalore,negative,Staff/Support,Support failed to respond to multiple emails
+1049,23-01-2024,app_store_review,2.0,ok,My order arrived almost an hour late and the food was cold (order #540552),negative,Delivery,Order arrived late and food was cold
+1554,01-09-2024,support_ticket,,no_rating,Driver could not find my building and just cancelled Agent Vikram was handling it.,negative,Delivery,Driver cancelled order due to navigation issues
+2328,03-02-2024,app_store_review,1.0,ok,Login button does nothing on the latest update (order #130221),negative,App Bug,Login button not working after latest update
+1984,08-01-2024,support_ticket,1.0,ok,Nobody from support replied to my three emails - my pizza order in Chennai,negative,Staff/Support,Support failed to respond to multiple emails
+1306,03-02-2024,survey_comment,1.0,ok,My order arrived almost an hour late and the food was cold (order #434198),negative,Delivery,Order arrived late and food was cold
+1646,09-03-2024,survey_comment,,no_rating,"Best delivery service in my city, never had an issue. This is the second time.",negative,Delivery,Second delivery issue experienced with this service
+1234,16-03-2024,survey_comment,2.0,ok,The store staff was friendly when I picked up my order - my thali order in Pune,positive,Staff/Support,Friendly store staff during pickup in Pune
+1326,01-02-2024,support_ticket,3.0,ok,Nobody from support replied to my three emails (order #918207),negative,Staff/Support,Support failed to respond to multiple emails
+2105,28-02-2024,support_ticket,,no_rating,The invoice amount does not match what the app showed me Agent Anil was handling it.,negative,Billing,Invoice amount mismatch with app display
+1311,09-01-2024,survey_comment,1.0,ok,Food was spilled all over the bag when it reached me - my sushi order in Pune,negative,Delivery,Order arrived with spilled food in the bag
+1993,unknown,survey_comment,,no_rating,The map screen freezes and I cannot place an order (order #496129),negative,App Bug,Order placement failed due to map screen freezing
+1307,03-06-2024,app_store_review,3.0,ok,"My refund still hasn't come after 10 days, this is ridiculous - my sushi order in Chennai",negative,Billing,Refund not received after 10 days
+2012,unknown,support_ticket,,no_rating,"BEST DELIVERY SERVICE IN MY CITY, NEVER HAD AN ISSUE (ORDER #579285)",positive,Delivery,Excellent delivery service with no issues
+2199,14-02-2024,app_store_review,3.0,ok,"Average experience, cooould be better",negative,Other,Customer had an average experience that could be improved
+1459,07-03-2024,survey_comment,,no_rating,"Five stars, the app is fantastic and reliable (order #856027)",positive,Other,Customer is very satisfied with the app's reliability
+2034,21-01-2024,app_store_review,2.0,ok,Why is there a service fee I never agreed to on my bill - my fruits order in Pune,negative,Billing,Disputed service fee on bill for fruits order
+1040,22-02-2024,survey_comment,1.0,ok,THE NEW VERSION DRAINS MY BATTERY SO FAST - MY FRUITS ORDER IN DELHI,negative,App Bug,New QuickCart version drains battery quickly
+2301,28-02-2024,app_store_review,2.0,ok,Delivery person was rude and threw the bag on the floor Agent Vikram was handling it.,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1559,23-02-2024,survey_comment,1.0,ok,THE INVOICE AMOUNT DOES NOT MATCH WHAT THE APP SHOWED ME (ORDER #774588),negative,Billing,Invoice amount does not match app order total
+1280,01-02-2024,survey_comment,3.0,ok,The invoice amount does not match what the app showed me (order #667851),negative,Billing,Invoice amount does not match order total
+1416,10-01-2024,survey_comment,2.0,ok,My order arrived almost an hour late and the food was cold (order #788793),negative,Delivery,Order arrived late and food was cold
+2431,20-01-2024,app_store_review,1.0,ok,APP STUCK ON LOADING SCREEN FOR 5 MINUTES THEN CLOSED - MY PIZZA ORDER IN DELHI,negative,App Bug,App crashed while waiting for pizza order in Delhi
+2421,15-01-2024,survey_comment,2.0,ok,App keeps crashing every time I open the cart (order #606110),negative,App Bug,App crashes every time I open the cart
+2792,unknown,survey_comment,1.0,ok,Customer care kept me on hold for 40 minutes then disconnected. This is the third time.,negative,Staff/Support,Customer care had poor phone support experience
+2446,26-02-2024,support_ticket,1.0,ok,"Cannot add address, the save button is greyed out (order #102359)",negative,App Bug,Save button is greyed out when adding address
+1783,11-03-2024,support_ticket,1.0,ok,The new versiooon drains my battery so fast (order #505205),negative,App Bug,New version causes fast battery drain
+2312,15-02-2024,app_store_review,5.0,ok,"Great experience overall, food always fresh Agent Rahul was handling it.",positive,Staff/Support,Customer had a positive experience with Agent Rahul
+1449,06-01-2024,support_ticket,,no_rating,"Best delivery service in my city, never had an issue (order #913331)",positive,Delivery,Excellent delivery service with no issues
+2769,unknown,survey_comment,1.0,ok,Login button does nothing on the latest update - my burger order in Hyderabad,negative,App Bug,Login button not working after latest update
+2798,16-03-2024,app_store_review,3.0,ok,Thank you to the agent Priya who handled my complaint so well. This is the fourth time.,negative,Staff/Support,Customer had a negative experience with staff support
+2236,01-03-2024,support_ticket,5.0,ok,"Super easy to use and quick checkout, well done team Agent Priya was handling it.",positive,Staff/Support,Agent Priya handled the issue efficiently and effectively.
+1071,09-03-2024,app_store_review,2.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price Agent Arjun was handling it.,negative,Billing,"Coupon failed to apply at checkout, paid full price"
+1702,02-01-2024,support_ticket,2.0,ok,Delivery person was rude and threw the bag on the floor - my biryani order in Mumbai,negative,Delivery,Delivery person was rude and threw order on the floor
+2444,19-01-2024,app_store_review,2.0,ok,The support agent was very helpful and solved my issue quickly - my thali order in Hyderabad,positive,Staff/Support,Support agent was very helpful and solved issue quickly
+1413,26-03-2024,support_ticket,,no_rating,Login button does nothing on the latest update (order #633036),negative,App Bug,Login button does not work after latest update
+2167,12-03-2024,survey_comment,2.0,ok,Chat support gave me copy paste answers that did not help - my thali order in Hyderabad,negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1361,04-01-2024,app_store_review,,no_rating,"Super easy to use and quick checkout, well done team - my sushi order in Chennai",positive,Other,User had a smooth and easy checkout experience
+2393,unknown,support_ticket,5.0,ok,"Super easy to use and quick checkout, well done team (order #746233)",positive,Other,User found QuickCart easy to use and checkout process quick
+2372,unknown,survey_comment,2.0,ok,GOT CHARGED FOR A SUBSCRIPTION I CANCELLED LAST MONTH - MY BURGER ORDER IN MUMBAI,negative,Billing,Charged for cancelled subscription and burger order
+1265,10-01-2024,survey_comment,3.0,ok,Delivery person was rude and threw the bag on the floor Agent Priya was handling it.,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1790,22-01-2024,app_store_review,5.0,ok,"Love this app, ordering is so smooth and fast (order #265603)",positive,Other,Customer is satisfied with the app's ordering process
+2239,11-03-2024,support_ticket,,no_rating,"LOVE THIS APP, ORDERING IS SO SMOOTH AND FAST",positive,Other,Customer loves the app's smooth and fast ordering process
+1319,12-01-2024,app_store_review,,no_rating,Order marked delivered but nothing arrived at my place Agent Priya was handling it.,negative,Delivery,Order not received despite delivery confirmation
+1208,24-02-2024,app_store_review,1.0,ok,App keeps crashing every time I open the cart (order #299254),negative,App Bug,App crashes every time I open the cart
+2291,11-01-2024,support_ticket,1.0,ok,"My refund still hasn't come after 10 days, this is ridiculous (order #109089)",negative,Billing,Refund not received after 10 days
+1528,17-01-2024,app_store_review,2.0,ok,"Items were missing from my delivery, got only half the order (order #465549)",negative,Delivery,"Missing items in delivery, only received half the order"
+2513,17-03-2024,app_store_review,4.0,ok,"PERFECT, THE APP FROZE AGAIN, WHAT A WONDERFUL FEATURE",negative,App Bug,App freezes unexpectedly
+1915,02-03-2024,app_store_review,3.0,ok,App keeps crashing every time I open the cart (order #263459),negative,App Bug,App crashes every time I open the cart
+1091,22-03-2024,survey_comment,,no_rating,Delivery person was rude and threw the bag on the floor - my pizza order in Kolkata,negative,Delivery,Delivery person was rude and threw the order on the floor
+2040,02-03-2024,app_store_review,,no_rating,Payment failed but money got deducted from my account - my thali order in Delhi,negative,Billing,Payment failed for order in Delhi with money deducted
+1874,14-03-2024,survey_comment,1.0,ok,"Package was left at the wrong door, I never received it (order #398739)",negative,Delivery,Order was left at the wrong door and not received
+1785,28-02-2024,survey_comment,,no_rating,The map screen freezes and I cannot place an order - my milk order in Delhi,negative,App Bug,"Map screen freezes, preventing order placement"
+1484,01-01-2024,app_store_review,3.0,ok,"Items were missing from my delivery, got only half the order (order #580233)",negative,Delivery,"Missing items in delivery, only received half the order"
+1264,01-11-2024,support_ticket,1.0,ok,"My refund still hasn't come after 10 days, this is ridiculous. This is the fourth time.",negative,Billing,"Refund not received after 10 days, fourth time"
+1135,07-01-2024,support_ticket,1.0,ok,Order marked delivered but nothing arrived at my place - my burger order in Bangalore,negative,Delivery,Order not received despite marked as delivered in Bangalore
+2378,07-03-2024,app_store_review,1.0,ok,The invoice amount does not match what the app showed me (order #436055),negative,Billing,Invoice amount does not match app order total
+1569,04-02-2024,support_ticket,4.0,ok,"Love this app, ordering is so smooth and fast - my biryani order in Kolkata",positive,Other,Customer had a smooth and fast ordering experience
+2358,03-05-2024,app_store_review,1.0,ok,The store staff was friendly when I picked up my order - my groceries order in Mumbai,positive,Staff/Support,Friendly store staff during pickup in Mumbai
+2134,14-01-2024,survey_comment,1.0,ok,Waited two hours and the order was finally cancelled by the app (order #785577),negative,App Bug,Order cancellation failed due to app issue
+1662,25-01-2024,app_store_review,3.0,ok,Why is there a service fee I never agreed to on my bill (order #848226),negative,Billing,Unwanted service fee on bill without consent
+1831,unknown,survey_comment,,no_rating,The map screen freezes and I cannot place an order (order #850534),negative,App Bug,"Map screen freezes, cannot place order"
+1301,23-03-2024,support_ticket,1.0,ok,Customer care kept me on hold for 40 minutes then disconnected - my fruits order in Mumbai!!!!,negative,Staff/Support,Customer care had a poor support experience
+1716,unknown,app_store_review,1.0,ok,Chat support gave me copy paste answers that did not help (order #893310),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1729,06-01-2024,survey_comment,2.0,ok,WAITED TWO HOURS AND THE ORDER WAS FINALLY CANCELLED BY THE APP. THIS IS THE FIRST TIME.,negative,App Bug,Order cancelled after two hours due to app issue
+1958,07-03-2024,support_ticket,1.0,ok,The support agent was very helpful and solved my issue quickly (order #877725),positive,Staff/Support,Support agent was very helpful and solved issue quickly
+1588,28-03-2024,survey_comment,4.0,ok,"Super easy to use and quick checkout, well done team (order #488414)",positive,Other,Customer praises ease of use and quick checkout process
+2425,15-01-2024,app_store_review,5.0,ok,"Five stars, the app is fantastic and reliable (order #921534)",positive,Other,Customer is very satisfied with the app's reliability
+1263,20-03-2024,support_ticket,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well - my burger order in Chennai,positive,Staff/Support,Customer praised agent Priya's handling of their complaint
+2303,19-01-2024,survey_comment,5.0,ok,"Love this app, ordering is so smooth and fast (order #285710)",positive,Other,Customer is satisfied with the app's ordering process
+1441,18-01-2024,survey_comment,3.0,ok,Delivery person was rude and threw the bag on the floor. This is the second time.,negative,Delivery,Delivery person was rude and threw the bag on the floor.
+1073,15-01-2024,survey_comment,1.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price Agent Sana was handling it.,negative,Billing,"Coupon did not apply at checkout, paid full price"
+2776,unknown,app_store_review,,no_rating,Chat support gave me copy paste answers that did not help (order #703080),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1452,08-03-2024,app_store_review,1.0,ok,Customer care kept me on hold for 40 minutes then disconnected - my pizza order in Kolkata,negative,Staff/Support,Customer care had a poor support experience
+1883,02-09-2024,support_ticket,2.0,ok,APP STUCK ON LOADING SCREEN FOR 5 MINUTES THEN CLOSED,negative,App Bug,App crashed while stuck on loading screen
+1766,03-01-2024,app_store_review,1.0,ok,Search bar shows no results even for items that exist (order #983825),negative,App Bug,Search bar shows no results for existing items
+1438,01-07-2024,app_store_review,4.0,possible_mismatch,"Best delivery service in my city, never had an issue Agent Sana was handling it.",positive,Staff/Support,Agent Sana handled delivery service issue effectively
+1323,17-02-2024,support_ticket,1.0,ok,Order marked delivered but nothing arrived at my place Agent Sana was handling it.,negative,Delivery,Order not received despite marked as delivered
+1089,12-02-2024,survey_comment,5.0,ok,"Love this app, ordering is so smooth and fast (order #934816)",positive,Other,Customer loves the app's smooth and fast ordering process
+1673,11-01-2024,survey_comment,1.0,ok,Got charged for a subscription I cancelled last month Agent Neha was handling it.!!!!,negative,Billing,Charged for cancelled subscription
+1836,unknown,survey_comment,1.0,ok,Nobody from support replied to my three emails (order #514515),negative,Staff/Support,Support failed to respond to multiple emails
+1112,03-01-2024,support_ticket,1.0,ok,Delivery person was rude and threw the bag on the floor - my biryani order in Chennai,negative,Delivery,Delivery person was rude and threw order on the floor
+1827,01-03-2024,survey_comment,,no_rating,"Package was left at the wrong door, I never received it (order #769068)",negative,Delivery,"Order was left at wrong door, not received"
+1475,03-02-2024,support_ticket,,no_rating,"Cannot add address, the save button is greyed out. This is the first time.",negative,App Bug,App crashed when trying to add address
+2784,03-03-2024,support_ticket,,no_rating,THANK YOU TO THE AGENT PRIYA WHO HANDLED MY COMPLAINT SO WELL AGENT ANIL WAS HANDLING IT.,positive,Staff/Support,"Agent Priya handled complaint well, unlike Agent Anil"
+2182,24-02-2024,app_store_review,,no_rating,App stuck on loading screen for 5 minutes then closed - my fruits order in Bangalore!!!!,negative,App Bug,"App crashed while loading, lost order in Bangalore"
+1002,18-01-2024,support_ticket,1.0,ok,My order arrived almost an hour late and the food was cold (order #343962),negative,Delivery,Order arrived late and food was cold
+1381,25-02-2024,support_ticket,3.0,ok,Driver could not find my building and just cancelled (order #969005),negative,Delivery,Driver cancelled order due to building not found
+1119,unknown,survey_comment,1.0,ok,DELIVERY PERSON WAS RUDE AND THREW THE BAG ON THE FLOOR (ORDER #637234),negative,Delivery,Delivery person was rude and threw the bag on the floor
+1094,08-03-2024,survey_comment,5.0,ok,"Great experience overall, food always fresh Agent Meera was handling it.",positive,Staff/Support,Customer had a positive experience with Agent Meera
+1950,17-01-2024,survey_comment,5.0,ok,"Five stars, the app is fantastic and reliable - my thali order in Chennai!!!!",positive,Other,Customer is extremely satisfied with the app and service
+1715,17-01-2024,app_store_review,1.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price (order #911763),negative,Billing,"Coupon did not apply at checkout, paid full price"
+1806,21-01-2024,support_ticket,,no_rating,"DOUBLE DEDUCTION ON MY CARD FOR ORDER, NEED THIS REVERSED ASAP AGENT VIKRAM WAS HANDLING IT.",negative,Billing,Double deduction on card needs to be reversed ASAP.
+1061,20-03-2024,support_ticket,5.0,possible_mismatch,"Best delivery service in my city, never had an issue - my milk order in Kolkata",positive,Delivery,Excellent delivery service in the reviewer's city
+2347,unknown,support_ticket,2.0,ok,The map screen freezes and I cannot place an order (order #346208),negative,App Bug,"Map screen freezes, cannot place order"
+2295,15-03-2024,app_store_review,,no_rating,Waited two hours and the order was finally cancelled by the app (order #120923),negative,App Bug,Order cancellation failed due to app issue
+1007,18-03-2024,app_store_review,2.0,ok,Delivery person was rude and threw the bag on the floor Agent Rahul was handling it.,negative,Delivery,Delivery person was rude and threw the bag on the floor
+2212,08-03-2024,app_store_review,2.0,ok,"PACKAGE WAS LEFT AT THE WRONG DOOR, I NEVER RECEIVED IT (ORDER #639737)",negative,Delivery,"Order was left at the wrong door, not received"
+1814,06-01-2024,survey_comment,2.0,ok,Driver could not find my building and just cancelled - my pizza order in Pune,negative,Delivery,Driver cancelled order due to building not found
+1954,19-01-2024,support_ticket,3.0,ok,Chat support gave me copy paste answers that did not help (order #250753),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1947,17-02-2024,app_store_review,2.0,ok,Waited two hours and the order was finally cancelled by the app - my thali order in Pune,negative,App Bug,Order cancellation app crashed for two hours
+2397,27-02-2024,survey_comment,,no_rating,"Five stars, the app is fantastic and reliable - my pizza order in Hyderabad",positive,Other,Customer is satisfied with the app and their pizza order
+2127,08-01-2024,support_ticket,3.0,ok,Login button does nothing on the latest update (order #313198),negative,App Bug,Login button not working after latest update
+1430,03-05-2024,survey_comment,2.0,ok,Order marked delivered but nothing arrived at my place - my thali order in Bangalore,negative,Delivery,Order not received despite marked as delivered
+1247,10-01-2024,support_ticket,5.0,ok,"Super easy to use and quick checkout, well done team (order #692862)",positive,Other,User found QuickCart easy to use and checkout process quick
+2086,13-02-2024,survey_comment,,no_rating,"GREAT EXPERIENCE OVERALL, FOOD ALWAYS FRESH (ORDER #312511)",positive,Other,Customer had a great experience with fresh food delivery
+1188,19-03-2024,app_store_review,5.0,ok,"Great experience overall, food always fresh Agent Priya was handling it.",positive,Staff/Support,Agent Priya provided good customer service.
+2290,11-03-2024,survey_comment,1.0,ok,WAITED TWO HOURS AND THE ORDER WAS FINALLY CANCELLED BY THE APP (ORDER #874337),negative,App Bug,Order cancellation app issue took two hours
+1668,26-01-2024,survey_comment,1.0,ok,App stuck on loading screen for 5 minutes then closed Agent Meera was handling it.,negative,App Bug,"App crashed while loading, causing frustration"
+2377,25-02-2024,app_store_review,3.0,ok,"My refund still hasn't come after 10 days, this is ridiculous - my groceries order in Delhi!!!!",negative,Billing,Refund not received after 10 days
+2391,09-02-2024,survey_comment,3.0,ok,"I was charged twice for the same order, please refund the extra amount (order #454005)",negative,Billing,"Charged twice for the same order, requesting a refund"
+1807,08-03-2024,survey_comment,3.0,ok,Notifications stopped working after the update - my burger order in Delhi,negative,App Bug,Notifications stopped working after the update
+1909,13-01-2024,survey_comment,2.0,ok,Waited two hours and the order was finally cancelled by the app. This is the fourth time.,negative,App Bug,Order cancelled after two hours due to app issues
+1942,15-02-2024,survey_comment,3.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price. This is the first time.,negative,Billing,"Coupon failed to apply at checkout, paid full price"
+1516,28-02-2024,app_store_review,1.0,ok,Custooomer care kept me on hold for 40 minutes then disconnected. This is the fourth time.,negative,Staff/Support,Customer service was unhelpful and disconnected the call.
+1886,24-02-2024,support_ticket,5.0,ok,"Love this app, ordering is so smooth and fast (order #673129)",positive,Other,Customer loves the app's smooth and fast ordering process
+2076,20-02-2024,app_store_review,,no_rating,"Best delivery service in my city, never had an issue Agent Arjun was handling it.",positive,Staff/Support,Agent Arjun handled delivery service issue effectively
+2790,15-01-2024,survey_comment,,no_rating,"Cannot add address, the save button is greyed out - my thali order in Kolkata.",negative,App Bug,App crashed while trying to add address
+1176,24-03-2024,support_ticket,3.0,ok,"Package was left at the wrong door, I never received it Agent Arjun was handling it.!!!!",negative,Delivery,Package was left at the wrong door
+2335,05-01-2024,survey_comment,2.0,ok,The store staff was friendly when I picked up my order (order #144454),positive,Staff/Support,Friendly store staff during order pickup
+1420,unknown,app_store_review,2.0,ok,Driver could not find my building and just cancelled. This is the third time.,negative,Delivery,Driver cancelled order due to navigation issues
+1351,27-02-2024,survey_comment,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #519692)",positive,Delivery,Excellent delivery service with no issues reported
+1722,04-03-2024,survey_comment,,no_rating,"Cannot add address, the save button is greyed out (order #264458)",negative,App Bug,Save button is greyed out when adding address
+1225,23-03-2024,app_store_review,1.0,ok,Search bar shows no results even for items that exist Agent Rahul was handling it.,negative,App Bug,Search bar not showing results for existing items
+1409,14-02-2024,survey_comment,2.0,ok,"Double deduction on my card for order, need this reversed asap Agent Rahul was handling it.",negative,Billing,Double deduction on card for order needs reversal ASAP
+2406,25-02-2024,app_store_review,2.0,ok,Login button does nothing on the latest update (order #109171),negative,App Bug,Login button does not work after latest update
+1589,20-02-2024,support_ticket,1.0,ok,The invoice amount does not match what the app showed me Agent Meera was handling it.,negative,Billing,Invoice amount does not match app's previous display
+1752,04-02-2024,app_store_review,2.0,ok,My order arrived almost an hour late and the food was cold. This is the third time.,negative,Delivery,Order arrived late and food was cold
+2289,21-02-2024,support_ticket,2.0,ok,Customer care kept me on hold for 40 minutes then disconnected (order #882208),negative,Staff/Support,Customer care had a poor support experience
+1259,02-02-2024,app_store_review,2.0,ok,Chat support gave me copy paste answers that did not help (order #796787),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+2282,12-03-2024,app_store_review,5.0,ok,"Super easy to use and quick checkout, well done team - my burger order in Chennai",positive,Other,User had a positive experience with QuickCart
+2207,26-01-2024,app_store_review,1.0,ok,Login button does nothing on the latest update Agent Anil was handling it.,negative,App Bug,Login button not working after latest update
+2195,11-02-2024,support_ticket,2.0,ok,"Items were missing frooom my delivery, got only half the order Agent Rahul was handling it.",negative,Delivery,"Missing items in delivery, only half the order was received"
+1216,02-09-2024,app_store_review,2.0,ok,"My refund still hasn't cooome after 10 days, this is ridiculous. This is the second time.",negative,Billing,"Refund not processed after 10 days, second time"
+2253,unknown,survey_comment,2.0,ok,Search bar shows no results even for items that exist (order #730745),negative,App Bug,Search bar not showing results for existing items
+2288,14-01-2024,app_store_review,2.0,ok,Notifications stopped working after the update. This is the second time.,negative,App Bug,Notifications stopped working after the update.
+1751,10-01-2024,app_store_review,,no_rating,Driver cooould not find my building and just cancelled,negative,Delivery,Driver had trouble finding the building and cancelled the order
+1542,02-08-2024,survey_comment,1.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price - my groceries order in Delhi,negative,Billing,Coupon did not apply at checkout for full price payment
+2478,17-02-2024,survey_comment,3.0,ok,Notifications stopped working after the update. This is the first time.,negative,App Bug,Notifications stopped working after the update.
+1978,28-02-2024,survey_comment,2.0,ok,Order marked delivered but nothing arrived at my place (order #719208),negative,Delivery,Order not received despite marked as delivered
+2121,unknown,app_store_review,1.0,ok,The store staff was friendly when I picked up my order. This is the first time.,positive,Staff/Support,Friendly store staff on order pickup
+2500,01-03-2024,app_store_review,2.0,ok,Got charged for a subscription I cancelled last month (order #878251),negative,Billing,Charged for cancelled subscription last month
+2154,20-03-2024,support_ticket,2.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well - my pizza order in Delhi,positive,Staff/Support,Customer praised agent Priya's handling of their complaint
+2063,08-02-2024,app_store_review,1.0,ok,Login button does nothing on the latest update. This is the third time.,negative,App Bug,Login button not working after latest update
+2149,25-02-2024,app_store_review,1.0,ok,Why is there a service fee I never agreed to on my bill. This is the fourth time.,negative,Billing,Unwanted service fee on bill for fourth time
+2340,07-03-2024,survey_comment,2.0,ok,App keeps crashing every time I open the cart - my groceries order in Chennai,negative,App Bug,App crashes every time I open the cart
+1198,13-03-2024,support_ticket,3.0,ok,"It is okay, nothing special!!!!",neutral,Other,Customer had a neutral experience with QuickCart
+1789,15-02-2024,app_store_review,,no_rating,"Great experience overall, food always fresh - my biryani order in Hyderabad",positive,Other,Customer had a great experience with QuickCart
+2000,06-03-2024,survey_comment,5.0,ok,"Super easy to use and quick checkout, well done team - my groceries order in Bangalore",positive,Other,User had a smooth and easy checkout experience
+1283,23-03-2024,support_ticket,1.0,ok,Customer care kept me on hold for 40 minutes then disconnected (order #373668),negative,Staff/Support,Customer care had a poor support experience
+1596,27-03-2024,survey_comment,2.0,ok,Chat support gave me copy paste answers that did not help (order #123107),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1997,10-01-2024,support_ticket,1.0,ok,"PACKAGE WAS LEFT AT THE WRONG DOOR, I NEVER RECEIVED IT (ORDER #721880)",negative,Delivery,Order was left at the wrong door
+1242,28-02-2024,survey_comment,3.0,ok,WHY IS THERE A SERVICE FEE I NEVER AGREED TO ON MY BILL - MY BURGER ORDER IN HYDERABAD,negative,Billing,Dispute over unexpected service fee on bill
+1688,24-03-2024,app_store_review,4.0,ok,"Great experience overall, food always fresh - my groceries order in Kolkata",positive,Other,Customer had a great experience with their groceries order
+2363,02-01-2024,app_store_review,,no_rating,"Super easy to use and quick checkout, well done team Agent Vikram was handling it.",positive,Staff/Support,Agent Vikram provided good customer service experience
+1286,13-03-2024,support_ticket,5.0,ok,"Great experience overall, food always fresh (order #845702)",positive,Other,Customer had a great experience with fresh food delivery
+1012,25-02-2024,app_store_review,2.0,ok,App keeps crashing every time I open the cart Agent Rahul was handling it.,negative,App Bug,App crashes every time I open the cart
+2489,08-03-2024,support_ticket,5.0,ok,"Five stars, the app is fantastic and reliable (ooorder #388628)",positive,Other,Customer is very satisfied with the app's reliability
+1779,unknown,survey_comment,3.0,ok,Customer care kept me on hold for 40 minutes then disconnected,negative,Staff/Support,Customer care had poor phone support experience
+1735,25-03-2024,survey_comment,2.0,ok,The support agent was very helpful and solved my issue quickly (order #714646),positive,Staff/Support,Support agent was very helpful and solved issue quickly
+2788,15-01-2024,survey_comment,3.0,ok,MY ORDER ARRIVED ALMOST AN HOUR LATE AND THE FOOD WAS COLD. THIS IS THE FOURTH TIME.,negative,Delivery,"Order arrived late and food was cold, fourth time"
+1485,10-01-2024,survey_comment,3.0,ok,"Items were missing from my delivery, got only half the order (order #817552)",negative,Delivery,"Missing items in delivery, only received half the order"
+1048,23-01-2024,survey_comment,2.0,ok,The map screen freezes and I cannot place an order (order #342495),negative,App Bug,"Map screen freezes, cannot place order"
+1773,06-02-2024,support_ticket,2.0,ok,"Package was left at the wrong door, I never received it - my fruits order in Hyderabad",negative,Delivery,"Order was delivered to wrong door, fruits were not received"
+1159,10-02-2024,app_store_review,1.0,ok,Order marked delivered but nothing arrived at my place - my biryani order in Delhi,negative,Delivery,Order not received despite marked as delivered
+1744,12-01-2024,survey_comment,3.0,ok,"Package was left at the wrong door, I never received it Agent Sana was handling it.",negative,Delivery,Package was left at the wrong door
+2369,11-03-2024,survey_comment,5.0,possible_mismatch,"Best delivery service in my city, never had an issue Agent Priya was handling it.",positive,Staff/Support,Agent Priya handled delivery service issue effectively
+1968,19-02-2024,support_ticket,,no_rating,Coupon SAVE50 did not apply at checkout and I paid full price - my groceries order in Hyderabad!!!!,negative,Billing,Coupon failed to apply at checkout for groceries order
+2066,01-03-2024,support_ticket,2.0,ok,Customer care kept me on hold for 40 minutes then disconnected (order #678985),negative,Staff/Support,Customer care had poor phone support experience
+1888,23-01-2024,survey_comment,,no_rating,The invoice amount does not match what the app showed me. This is the first time.!!!!,negative,Billing,Invoice amount does not match app display
+2106,15-02-2024,app_store_review,2.0,ok,Customer care kept me on hold for 40 minutes then disconnected - my biryani order in Chennai,negative,Staff/Support,Customer care had a poor support experience
+2297,21-02-2024,app_store_review,2.0,ok,"Items were missing from my delivery, got only half the order (order #929389)",negative,Delivery,"Missing items in delivery, only received half the order"
+1941,07-01-2024,app_store_review,5.0,possible_mismatch,"Best delivery service in my city, never had an issue - my biryani order in Delhi",positive,Delivery,Excellent delivery service in the reviewer's city
+2477,08-03-2024,support_ticket,1.0,ok,"Items were missing from my delivery, got only half the order (order #345808)",negative,Delivery,"Missing items in delivery, only received half the order"
+1327,unknown,app_store_review,1.0,ok,App stuck on loading screen for 5 minutes then closed Agent Sana was handling it.,negative,App Bug,App crashed while loading screen
+2809,03-04-2024,survey_comment,3.0,ok,the support agent was very helpful and solved my issue quickly agent meera was handling it.,positive,Staff/Support,Support agent was very helpful and solved issue quickly.
+1774,11-02-2024,app_store_review,2.0,ok,Notifications stopped working after the update (order #143141),negative,App Bug,Notifications stopped working after the update
+1289,03-02-2024,support_ticket,2.0,ok,"My refund still hasn't come after 10 days, this is ridiculous (order #777366)",negative,Billing,Refund not received after 10 days
+1415,10-03-2024,survey_comment,2.0,ok,"I was charged twice for the same order, please refund the extra amount Agent Neha was handling it.",negative,Billing,Customer was charged twice for the same order
+2123,24-02-2024,app_store_review,,no_rating,Thank you to the agent Priya who handled my complaint so well Agent Arjun was handling it.,positive,Staff/Support,Customer service agent handled complaint well
+2348,02-02-2024,support_ticket,4.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #516849)",positive,Delivery,Excellent delivery service with no issues reported
+2458,26-03-2024,app_store_review,1.0,ok,"DOUBLE DEDUCTION ON MY CARD FOR ORDER, NEED THIS REVERSED ASAP. THIS IS THE THIRD TIME.",negative,Billing,Double deduction on card for order needs reversal ASAP
+1962,27-02-2024,app_store_review,5.0,ok,"Super easy to use and quick checkout, well done team - my sushi order in Hyderabad",positive,Other,User had a smooth and easy checkout experience
+1206,15-02-2024,support_ticket,1.0,ok,Food was spilled all over the bag when it reached me (order #313214),negative,Delivery,Order arrived with spilled food in the bag
+2110,04-03-2024,app_store_review,,no_rating,Driver could not find my building and just cancelled (order #768444),negative,Delivery,Driver cancelled order due to navigation issues
+1004,26-01-2024,app_store_review,,no_rating,The invoice amount does not match what the app showed me (order #988662),negative,Billing,Invoice amount does not match app order total
+1578,19-03-2024,support_ticket,,no_rating,"Super easy to use and quick checkout, well done team. This is the first time.",positive,App Bug,First-time user had a smooth checkout experience
+1461,22-02-2024,support_ticket,1.0,ok,Payment failed but money got deducted from my account (order #698749),negative,Billing,Payment failed with unauthorized account deduction
+1178,17-02-2024,survey_comment,,no_rating,"Best delivery service in my city, never had an issue. This is the third time.",negative,Delivery,Third delivery issue experienced with QuickCart
+1760,22-01-2024,app_store_review,3.0,ok,Order marked delivered but nothing arrived at my place (order #108474),negative,Delivery,Order not received despite marked as delivered
+1805,16-02-2024,survey_comment,,no_rating,The new version drains my battery so fast Agent Rahul was handling it.,negative,App Bug,New version causes battery drain issues
+1027,02-10-2024,support_ticket,3.0,ok,CHAT SUPPORT GAVE ME COPY PASTE ANSWERS THAT DID NOT HELP (ORDER #515011),negative,Staff/Support,Chat support gave unhelpful copy-paste answers
+1189,11-01-2024,app_store_review,1.0,ok,Driver could not find my building and just cancelled - my groceries order in Mumbai,negative,Delivery,Driver cancelled order due to navigation issues in Mumbai
+1799,11-03-2024,survey_comment,,no_rating,LOGIN BUTTON DOES NOTHING ON THE LATEST UPDATE (ORDER #637395),negative,App Bug,Login button does nothing after latest update
+1887,02-12-2024,app_store_review,2.0,ok,The invoice amount does not match what the app showed me. This is the third time.,negative,Billing,"Invoice amount mismatch, third time it happened"
+1095,05-01-2024,support_ticket,3.0,ok,"I was charged twice for the same order, please refund the extra amount - my sushi order in Pune",negative,Billing,Customer was charged twice for the same order
+1041,unknown,app_store_review,2.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well. This is the first time.,positive,Staff/Support,Customer service agent handled complaint well first time
+1897,20-01-2024,support_ticket,3.0,ok,App stuck on loading screen for 5 minutes then closed (order #286367),negative,App Bug,App crashed while stuck on loading screen for 5 minutes
+2317,24-02-2024,app_store_review,2.0,ok,"Items were missing frooom my delivery, got only half the order - my fruits order in Mumbai",negative,Delivery,"Missing items in delivery, only half of the order received"
+1758,unknown,support_ticket,5.0,possible_mismatch,"BEST DELIVERY SERVICE IN MY CITY, NEVER HAD AN ISSUE",positive,Delivery,Excellent delivery service with no issues
+1374,13-01-2024,support_ticket,1.0,ok,Driver could not find my building and just cancelled (order #282237),negative,Delivery,Driver cancelled order due to building not found
+1828,22-03-2024,survey_comment,1.0,ok,Waited two hours and the order was finally cancelled by the app - my groceries order in Bangalore,negative,App Bug,Order cancellation app crashed for two hours
+1035,unknown,app_store_review,,no_rating,"Best delivery service in my city, never had an issue (order #925622)",positive,Delivery,Excellent delivery service with no issues reported
+1407,18-01-2024,app_store_review,2.0,ok,DRIVER COULD NOT FIND MY BUILDING AND JUST CANCELLED (ORDER #791423),negative,Delivery,Driver cancelled order due to building not found
+1072,02-01-2024,app_store_review,1.0,ok,Payment failed but money got deducted from my account. This is the third time.,negative,Billing,Payment failed with unauthorized account deduction
+1201,28-01-2024,app_store_review,3.0,ok,The map screen freezes and I cannot place an order. This is the fourth time.,negative,App Bug,"Map screen freezes, preventing order placement"
+2273,03-01-2024,survey_comment,1.0,ok,CUSTOMER CARE KEPT ME ON HOLD FOR 40 MINUTES THEN DISCONNECTED (ORDER #219936),negative,Staff/Support,Customer service disconnected after 40 minutes on hold
+1400,03-03-2024,support_ticket,5.0,ok,"Five stars, the app is fantastic and reliable (order #245718)",positive,Other,Customer is very satisfied with the app's reliability
+1284,04-01-2024,support_ticket,2.0,ok,Payment failed but money got deducted from my account (order #907557),negative,Billing,Payment failed with unauthorized account deduction
+2128,unknown,survey_comment,3.0,ok,Order marked delivered but nothing arrived at my place (order #676537),negative,Delivery,Order not received despite delivery confirmation
+1098,12-01-2024,survey_comment,3.0,ok,The map screen freezes and I cannot place an order - my fruits order in Delhi,negative,App Bug,"Map screen freezes, preventing order placement"
+2046,unknown,support_ticket,1.0,ok,Order marked delivered but nothing arrived at my place - my burger order in Hyderabad,negative,Delivery,Order not received despite marked as delivered
+1500,17-03-2024,app_store_review,4.0,ok,"Love this app, ordering is so smooth and fast (order #571228)",positive,Other,Customer loves the app's smooth and fast ordering process
+1592,unknown,survey_comment,5.0,ok,"Great experience overall, food always fresh - my fruits order in Delhi",positive,Other,Customer had a great experience with fresh food delivery
+1191,08-01-2024,app_store_review,5.0,ok,"Great experience overall, food always fresh Agent Sana was handling it.",positive,Staff/Support,Agent Sana provided good customer service experience
+1786,14-03-2024,survey_comment,,no_rating,Driver could not find my building and just cancelled - my burger order in Mumbai,negative,Delivery,Driver cancelled order due to navigation issues in Mumbai
+1764,12-01-2024,app_store_review,1.0,ok,Food was spilled all over the bag when it reached me (order #107052),negative,Delivery,Order arrived with spilled food in the bag
+1388,24-03-2024,survey_comment,2.0,ok,Driver could not find my building and just cancelled (order #170634),negative,Delivery,Driver cancelled order due to building not found
+1606,unknown,survey_comment,,no_rating,The invoice amount does not match what the app showed me - my milk order in Pune,negative,Billing,Invoice amount does not match app shown order
+1172,18-02-2024,survey_comment,,no_rating,The map screen freezes and I cannot place an order (order #201377),negative,App Bug,"Map screen freezes, cannot place order"
+2122,unknown,survey_comment,1.0,ok,The map screen freezes and I cannot place an order (order #475394),negative,App Bug,"Map screen freezes, cannot place order"
+1023,unknown,app_store_review,2.0,ok,Waited two hours and the order was finally cancelled by the app (order #520521),negative,App Bug,Order cancellation took two hours due to app issue
+1985,13-02-2024,app_store_review,1.0,ok,"My refund still hasn't come after 10 days, this is ridiculous (order #750348)",negative,Billing,Refund not received after 10 days
+2041,28-02-2024,support_ticket,,no_rating,"Five stars, the app is fantastic and reliable (order #128673)",positive,Other,Customer is very satisfied with the app's reliability
+1093,01-03-2024,survey_comment,,no_rating,App stuck on loading screen for 5 minutes then closed (order #970357),negative,App Bug,App crashed on loading screen for 5 minutes
+1235,22-03-2024,survey_comment,2.0,ok,GOT CHARGED FOR A SUBSCRIPTION I CANCELLED LAST MONTH AGENT RAHUL WAS HANDLING IT.,negative,Billing,Customer was charged for cancelled subscription
+1889,13-03-2024,support_ticket,2.0,ok,The new version drains my battery so fast - my groceries order in Mumbai,negative,App Bug,New version causes battery drain with grocery order issue
+2070,02-03-2024,survey_comment,3.0,ok,Got charged for a subscription I cancelled last month (order #685283),negative,Billing,Charged for cancelled subscription last month
+1380,18-01-2024,survey_comment,2.0,ok,The map screen freezes and I cannot place an order!!!!,negative,App Bug,"Map screen freezes, preventing order placement"
+2473,28-03-2024,app_store_review,3.0,ok,Looogin button does nothing on the latest update (order #470334),negative,App Bug,Login button does not work after latest update
+1249,04-03-2024,support_ticket,,no_rating,"Love this app, ordering is so smooth and fast Agent Arjun was handling it.",positive,Staff/Support,Smooth and fast ordering experience with good support
+1344,07-03-2024,app_store_review,5.0,ok,"Super easy to use and quick checkout, well done team - my groceries order in Delhi",positive,Other,User had a smooth and easy checkout experience
+1435,20-02-2024,survey_comment,1.0,ok,Waited two hours and the order was finally cancelled by the app Agent Arjun was handling it.,negative,App Bug,Order cancellation was delayed due to app issues
+2251,14-01-2024,support_ticket,2.0,ok,"Cannot add address, the save button is greyed out - my fruits order in Bangalore",negative,App Bug,App has a greyed-out save button for address
+2459,23-02-2024,app_store_review,2.0,ok,"My refund still hasn't come after 10 days, this is ridiculous (order #414787)",negative,Billing,Refund not received after 10 days
+1102,12-03-2024,app_store_review,3.0,ok,Waited two hours and the order was finally cancelled by the app - my burger order in Kolkata,negative,Delivery,Order took two hours to cancel in Kolkata
+2329,unknown,app_store_review,1.0,ok,Nobody from support replied to my three emails (order #565713),negative,Staff/Support,Support failed to respond to multiple emails
+1322,06-01-2024,support_ticket,4.0,ok,"Love this app, ordering is so smooth and fast - my thali order in Mumbai",positive,Other,Customer had a smooth and fast ordering experience
+1062,16-02-2024,app_store_review,3.0,ok,The new version drains my battery so fast - my burger order in Chennai,negative,App Bug,New version causes battery drain with app crashes
+2796,16-01-2024,support_ticket,1.0,ok,The new version drains my battery so fast (order #972335).,negative,App Bug,New version causes fast battery drain
+1212,21-03-2024,support_ticket,3.0,ok,Order marked delivered but nothing arrived at my place (order #961501),negative,Delivery,Order not received despite delivery confirmation
+2283,13-02-2024,app_store_review,2.0,ok,Order marked delivered but nothing arrived at my place (order #400798),negative,Delivery,Order not received despite delivery confirmation
+1488,23-03-2024,support_ticket,,no_rating,"Package was left at the wrong door, I never received it Agent Meera was handling it.",negative,Delivery,Package was left at the wrong door
+2068,03-09-2024,survey_comment,5.0,ok,"Love this app, ordering is so smooth and fast - my thali order in Hyderabad",positive,Other,Customer had a smooth and fast ordering experience
+1334,03-02-2024,app_store_review,,no_rating,"Great experience overall, food always fresh - my fruits order in Hyderabad",positive,Other,Customer had a great experience with fresh food delivery
+2441,25-03-2024,survey_comment,1.0,ok,The store staff was friendly when I picked up my order - my milk order in Bangalore,positive,Staff/Support,Friendly store staff during pickup in Bangalore
+1271,15-03-2024,support_ticket,4.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #190400)",positive,Delivery,Excellent delivery service with no issues reported
+1549,unknown,app_store_review,1.0,ok,"Items were missing from my delivery, got only half the order (order #870033)",negative,Delivery,"Missing items in delivery, only received half the order"
+2419,02-01-2024,app_store_review,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #502537)",positive,Delivery,Excellent delivery service with no issues
+1518,07-02-2024,app_store_review,5.0,ok,"Love this app, ordering is so smooth and fast - my pizza order in Kolkata",positive,Other,Customer had a smooth and fast ordering experience
+2226,04-03-2024,support_ticket,,no_rating,"Love this app, ordering is so smooth and fast (order #389635)!!!!",positive,Other,Customer loves the app's smooth and fast ordering process
+1075,14-03-2024,app_store_review,2.0,ok,Waited twooo hours and the order was finally cancelled by the app,negative,App Bug,Order cancellation took too long due to app issues
+2413,02-05-2024,app_store_review,1.0,ok,The new version drains my battery so fast - my sushi order in Bangalore,negative,App Bug,New version causes battery drain with app crashes
+2186,08-02-2024,support_ticket,,no_rating,"Five stars, the app is fantastic and reliable - my pizza order in Kolkata",positive,Other,Customer had a positive experience with the app and delivery
+2467,07-03-2024,survey_comment,,no_rating,"Best delivery service in my city, never had an issue - my burger order in Pune",positive,Delivery,Satisfied with delivery service in Pune
+2357,18-02-2024,support_ticket,,no_rating,Notifications stopped working after the update - my milk order in Chennai,negative,App Bug,Notifications stopped working after the update
+1318,13-01-2024,support_ticket,,no_rating,"Cannot add address, the save button is greyed out. This is the fourth time.",negative,App Bug,App crashed while trying to save address
+2374,01-02-2024,support_ticket,1.0,ok,Payment failed but money got deducted from my account (order #239685),negative,Billing,Payment failed with unauthorized account deduction
+2201,17-03-2024,support_ticket,2.0,ok,"PACKAGE WAS LEFT AT THE WRONG DOOR, I NEVER RECEIVED IT AGENT RAHUL WAS HANDLING IT.",negative,Delivery,Package was left at the wrong door
+2164,01-01-2024,app_store_review,,no_rating,App stuck on loading screen for 5 minutes then closed. This is the second time.!!!!,negative,App Bug,App crashed twice due to loading screen issues
+2430,22-03-2024,support_ticket,,no_rating,Why is there a service fee I never agreed to on my bill (order #405579),negative,Billing,Unwanted service fee on bill
+2366,03-03-2024,survey_comment,1.0,ok,Why is there a service fee I never agreed to on my bill. This is the first time.,negative,Billing,Unwanted service fee on bill without consent
+1524,unknown,survey_comment,1.0,ok,"Items were missing from my delivery, got only half the order (order #808308)",negative,Delivery,"Missing items in delivery, only received half the order"
+2416,unknown,app_store_review,5.0,ok,"Five stars, the app is fantastic and reliable (order #125882)",positive,Other,Customer is very satisfied with the app's reliability
+1657,04-03-2024,support_ticket,3.0,ok,Delivery person was rude and threw the bag on the floor. This is the third time.,negative,Delivery,Delivery person was rude and threw the bag on the floor.
+1032,18-01-2024,app_store_review,5.0,ok,"Five stars, the app is fantastic and reliable (order #178898)",positive,Other,Customer is very satisfied with the app's reliability
+2132,02-02-2024,survey_comment,1.0,ok,Login button does nothing on the latest update - my fruits order in Bangalore,negative,App Bug,Login button not working after latest update
+1446,unknown,support_ticket,1.0,ok,THE MAP SCREEN FREEZES AND I CANNOT PLACE AN ORDER (ORDER #403662),negative,App Bug,"Map screen freezes, preventing order placement"
+2269,04-02-2024,support_ticket,3.0,ok,App keeps crashing every time I ooopen the cart (order #500019),negative,App Bug,App keeps crashing when opening the cart
+2235,21-02-2024,app_store_review,,no_rating,Nobody from support replied to my three emails - my thali order in Chennai,negative,Staff/Support,Support team failed to respond to multiple emails
+2760,13-03-2024,app_store_review,2.0,ok,"Package was left at the wrong door, I never received it (order #950472)",negative,Delivery,Order was left at the wrong door
+1136,06-01-2024,survey_comment,2.0,ok,My order arrived almost an hour late and the food was cold Agent Anil was handling it.,negative,Delivery,Order arrived late and food was cold
+1741,20-02-2024,app_store_review,1.0,ok,ORDER MARKED DELIVERED BUT NOTHING ARRIVED AT MY PLACE (ORDER #825452),negative,Delivery,Order not received despite marked as delivered
+1431,unknown,support_ticket,3.0,ok,Search bar shooows no results even for items that exist. This is the fourth time.,negative,App Bug,Search bar fails to show results for existing items.
+2089,unknown,survey_comment,1.0,ok,"My refund still hasn't cooome after 10 days, this is ridiculous (order #277477)",negative,Billing,Refund not received after 10 days
+2442,19-03-2024,app_store_review,2.0,ok,The store staff was friendly when I picked up my order Agent Sana was handling it.,positive,Staff/Support,Friendly store staff and agent Sana handled order pickup
+1876,26-01-2024,survey_comment,4.0,ok,"SUPER EASY TO USE AND QUICK CHECKOUT, WELL DONE TEAM. THIS IS THE FOURTH TIME.",positive,Other,Customer praises ease of use and quick checkout process.
+1536,04-02-2024,survey_comment,,no_rating,"I was charged twice for the same order, please refund the extra amount (order #687234)",negative,Billing,"Duplicate charge for same order, requesting refund"
+1521,11-01-2024,app_store_review,2.0,ok,Delivery person was rude and threw the bag on the floor (order #895338),negative,Delivery,Delivery person was rude and threw the bag on the floor
+1572,01-01-2024,app_store_review,1.0,ok,The invoice amount does not match what the app showed me Agent Priya was handling it.,negative,Billing,Invoice amount mismatch with app display
+1708,unknown,survey_comment,2.0,ok,Customer care kept me on hold for 40 minutes then disconnected (order #890109),negative,Staff/Support,Customer care had poor phone support experience
+1587,unknown,app_store_review,3.0,ok,The map screen freezes and I cannot place an order (order #801534),negative,App Bug,"Map screen freezes, cannot place order"
+2035,16-03-2024,app_store_review,2.0,ok,The store staff was friendly when I picked up my order (order #362352),positive,Staff/Support,Friendly store staff during order pickup
+2471,14-01-2024,support_ticket,1.0,ok,The store staff was friendly when I picked up my order (order #216155),positive,Staff/Support,Friendly store staff during order pickup
+1903,12-01-2024,support_ticket,,no_rating,DRIVER COULD NOT FIND MY BUILDING AND JUST CANCELLED - MY GROCERIES ORDER IN MUMBAI,negative,Delivery,Driver cancelled order due to building not found
+2468,unknown,support_ticket,1.0,ok,Delivery person was rude and threw the bag on the floor (order #746326),negative,Delivery,Delivery person was rude and threw the bag on the floor
+1142,15-03-2024,app_store_review,1.0,ok,"Double deduction on my card for order, need this reversed asap Agent Anil was handling it.",negative,Billing,Double deduction on card for order needs reversal ASAP
+2490,04-03-2024,survey_comment,1.0,ok,App stuck on loading screen for 5 minutes then closed - my sushi order in Mumbai,negative,App Bug,"App crashed while loading, affecting order in Mumbai"
+2300,unknown,app_store_review,2.0,ok,"I was charged twice for the same order, please refund the extra amount (order #754489)",negative,Billing,"Duplicate charge for same order, requesting refund"
+1074,19-01-2024,support_ticket,2.0,ok,App stuck on loading screen for 5 minutes then closed (order #340044),negative,App Bug,App crashed while stuck on loading screen for 5 minutes
+1025,03-01-2024,app_store_review,2.0,ok,"Double deduction on my card for order, need this reversed asap. This is the second time.",negative,Billing,Double deduction on card for order needs reversal ASAP
+2279,02-01-2024,survey_comment,5.0,ok,"Five stars, the app is fantastic and reliable. This is the second time.!!!!",positive,App Bug,App crashed again despite being reliable
+1666,unknown,support_ticket,3.0,ok,GOT CHARGED FOR A SUBSCRIPTION I CANCELLED LAST MONTH (ORDER #694797),negative,Billing,Charged for cancelled subscription last month
+1471,13-01-2024,app_store_review,2.0,ok,The map screen freezes and I cannot place an order. This is the third time.,negative,App Bug,"Map screen freezes, cannot place order"
+1792,15-02-2024,app_store_review,3.0,ok,Waited two hours and the order was finally cancelled by the app (order #769900),negative,App Bug,Order cancellation failed due to app issue
+1068,20-03-2024,app_store_review,1.0,ok,COUPON SAVE50 DID NOT APPLY AT CHECKOUT AND I PAID FULL PRICE (ORDER #360247),negative,Billing,"Coupon did not apply at checkout, paid full price"
+1399,17-02-2024,app_store_review,2.0,ok,The support agent was very helpful and solved my issue quickly. This is the fourth time.,neutral,Staff/Support,Support agent was helpful but issue recurred
+2424,02-03-2024,support_ticket,,no_rating,"Super easy to use and quick checkout, well done team - my milk order in Delhi",positive,Other,User had a smooth and easy checkout experience
+1674,17-02-2024,survey_comment,,no_rating,Food was spilled all over the bag when it reached me (order #376002),negative,Delivery,Order arrived with spilled food in the bag
+1506,19-02-2024,app_store_review,3.0,ok,App stuck on loading screen for 5 minutes then closed. This is the second time.,negative,App Bug,App crashed twice due to loading screen issues
+1793,15-02-2024,survey_comment,3.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price (order #243110),negative,Billing,"Coupon did not apply at checkout, paid full price"
+1026,22-03-2024,support_ticket,1.0,ok,Payment failed but money got deducted from my account. This is the first time.,negative,Billing,Payment failed with unauthorized account deduction
+2370,19-01-2024,support_ticket,2.0,ok,DRIVER COULD NOT FIND MY BUILDING AND JUST CANCELLED (ORDER #245967),negative,Delivery,Driver cancelled order due to building not found
+1778,26-02-2024,app_store_review,5.0,ok,"Great experience overall, food always fresh (order #414021)",positive,Other,Customer had a great experience with fresh food delivery
+2137,14-02-2024,survey_comment,,no_rating,"Double deduction on my card for order, need this reversed asap - my pizza order in Delhi",negative,Billing,Double deduction on card for order needs reversal ASAP
+1063,unknown,app_store_review,5.0,ok,"Great experience overall, food always fresh Agent Vikram was handling it.",positive,Staff/Support,Agent Vikram provided good customer service.
+2003,20-02-2024,support_ticket,2.0,ok,Food was spilled all over the bag when it reached me - my pizza order in Kolkata,negative,Delivery,Pizza order arrived with food spilled on the bag
+2361,unknown,survey_comment,,no_rating,The support agent was very helpful and solved my issue quickly Agent Sana was handling it.,positive,Staff/Support,Support agent was very helpful and solved issue quickly
+1498,13-02-2024,app_store_review,5.0,ok,"SUPER EASY TO USE AND QUICK CHECKOUT, WELL DONE TEAM (ORDER #624977)",positive,Other,Easy to use and quick checkout process
+1423,16-02-2024,support_ticket,2.0,ok,The new version drains my battery so fast Agent Vikram was handling it.,negative,App Bug,New version causes battery drain issues
+1816,22-01-2024,support_ticket,,no_rating,"Love this app, ordering is so smooth and fast Agent Anil was handling it.",positive,Staff/Support,Customer had a positive experience with Agent Anil
+1898,20-01-2024,support_ticket,1.0,ok,FOOD WAS SPILLED ALL OVER THE BAG WHEN IT REACHED ME (ORDER #652367),negative,Delivery,Order arrived with food spilled all over the bag
+1924,20-03-2024,app_store_review,3.0,ok,The store staff was friendly when I picked up my order (order #625986),positive,Staff/Support,Friendly store staff during order pickup
+2777,27-01-2024,support_ticket,1.0,ok,Search bar shows no results even for items that exist (order #993590),negative,App Bug,Search bar shows no results for existing items
+1917,13-01-2024,survey_comment,2.0,ok,"Items were missing from my delivery, got only half the order Agent Neha was handling it.",negative,Delivery,"Missing items in delivery, poor order fulfillment"
+1397,13-02-2024,survey_comment,,no_rating,Search bar shows no results even for items that exist (order #316818),negative,App Bug,Search bar not showing results for existing items
+1229,unknown,survey_comment,1.0,ok,Driver could not find my building and just cancelled (order #389366),negative,Delivery,Driver cancelled order due to building not found
+1404,20-01-2024,survey_comment,1.0,ok,"Cannot add address, the save button is greyed out!!!!",negative,App Bug,Save button is greyed out when adding address
+1694,unknown,support_ticket,2.0,ok,"Cannot add address, the save button is greyed out (order #542372)",negative,App Bug,Save button is greyed out when adding address
+2336,23-03-2024,support_ticket,3.0,ok,The support agent was very helpful and solved my issue quickly. This is the third time.,positive,Staff/Support,Support agent was helpful and solved issue quickly
+2337,03-03-2024,app_store_review,3.0,ok,Customer care kept me on hold for 40 minutes then disconnected (order #615338),negative,Staff/Support,Customer care had poor phone support experience
+1626,02-01-2024,app_store_review,3.0,ok,"Items were missing from my delivery, got only half the order - my milk order in Chennai",negative,Delivery,"Missing items in delivery, received only half the order"
+2385,04-03-2024,support_ticket,2.0,ok,Order marked delivered but nothing arrived at my place (order #585166),negative,Delivery,Order not received despite marked as delivered
+1550,13-02-2024,support_ticket,3.0,ok,Waited two hours and the order was finally cancelled by the app Agent Meera was handling it.,negative,App Bug,Order cancellation took two hours due to app issues
+1742,unknown,survey_comment,3.0,ok,Waited two hours and the order was finally cancelled by the app Agent Rahul was handling it.,negative,App Bug,Order cancellation took two hours due to app issues
+2032,12-01-2024,support_ticket,,no_rating,"Double deduction on my card for order, need this reversed asap (order #745559)",negative,Billing,Double deduction on card for order needs reversal
+2142,04-01-2024,survey_comment,1.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price Agent Rahul was handling it.,negative,Billing,"Coupon failed to apply at checkout, paid full price"
+2376,21-03-2024,survey_comment,3.0,ok,Waited two hours and the order was finally cancelled by the app (order #280793),negative,App Bug,Order cancellation failed due to app issue
+1635,23-01-2024,survey_comment,,no_rating,My order arrived almost an hour late and the food was cold (order #791442),negative,Delivery,Order arrived late and food was cold
+1755,10-02-2024,support_ticket,1.0,ok,The new version drains my battery so fast (order #810477),negative,App Bug,New version causes fast battery drain
+2302,22-01-2024,support_ticket,,no_rating,"Five stars, the app is fantastic and reliable (order #395322)",positive,Other,Customer is very satisfied with the app's reliability
+1945,02-04-2024,survey_comment,,no_rating,"Love this app, ordering is so smooth and fast (order #117224)",positive,Other,Customer is satisfied with the app's ordering process
+2807,unknown,survey_comment,1.0,ok,the invoice amount does not match what the app showed me agent sana was handling it.,negative,Billing,Invoice amount mismatch with app display
+2470,03-03-2024,support_ticket,3.0,ok,App keeps crashing every time I open the cart (order #362139),negative,App Bug,App crashes every time I open the cart
+1881,14-03-2024,app_store_review,2.0,ok,Customer care kept me on hold for 40 minutes then disconnected (order #546772),negative,Staff/Support,Customer care had a poor support experience
+2804,06-01-2024,survey_comment,2.0,ok,waited two hours and the order was finally cancelled by the app. this is the first time.,negative,App Bug,App crashed and cancelled order after two hours wait
+1701,16-02-2024,support_ticket,1.0,ok,"Items were missing from my delivery, got only half the order (order #735173)",negative,Delivery,"Missing items in delivery, only received half the order"
+1981,16-03-2024,support_ticket,1.0,ok,"I was charged twice fooor the same order, please refund the extra amount",negative,Billing,Customer was charged twice for the same order
+2481,19-01-2024,support_ticket,,no_rating,The map screen freezes and I cannot place an order Agent Neha was handling it.,negative,App Bug,"Map screen freezes, cannot place an order"
+2083,02-02-2024,survey_comment,2.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price (order #762233),negative,Billing,"Coupon did not apply at checkout, paid full price"
+1228,22-02-2024,app_store_review,2.0,ok,Driver could not find my building and just cancelled Agent Meera was handling it.,negative,Delivery,Driver cancelled order due to navigation issues
+1302,05-02-2024,app_store_review,1.0,ok,NOBODY FROM SUPPORT REPLIED TO MY THREE EMAILS (ORDER #693022),negative,Staff/Support,Support failed to respond to multiple emails
+2308,19-01-2024,support_ticket,2.0,ok,App keeps crashing every time I open the cart (order #307324),negative,App Bug,App crashes every time I open the cart
+1337,unknown,support_ticket,2.0,ok,"Items were missing from my delivery, got only half the order - my pizza order in Pune",negative,Delivery,"Missing items in delivery, received only half the order"
+1837,03-02-2024,app_store_review,3.0,ok,Delivery person was rude and threw the bag on the floor (order #797670),negative,Delivery,Delivery person was rude and threw the bag on the floor
+1914,24-03-2024,survey_comment,2.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #291285),positive,Staff/Support,Customer service agent handled complaint well
+1560,02-03-2024,app_store_review,4.0,ok,"Super easy to use and quick checkout, well done team (order #621877)!!!!",positive,Other,Easy to use and quick checkout process
+1028,12-01-2024,app_store_review,2.0,ok,Driver could not find my building and just cancelled (order #323508),negative,Delivery,Driver cancelled order due to building not found
+1910,16-01-2024,app_store_review,2.0,ok,Got charged for a subscription I cancelled last month (order #991913),negative,Billing,Charged for cancelled subscription last month
+2184,01-02-2024,survey_comment,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #851485)",positive,Delivery,Excellent delivery service with no issues reported
+1163,05-01-2024,survey_comment,2.0,ok,The map screen freezes and I cannot place an order. This is the second time.,negative,App Bug,"Map screen freezes, cannot place order"
+1402,06-01-2024,support_ticket,2.0,ok,THE NEW VERSION DRAINS MY BATTERY SO FAST (ORDER #145240),negative,App Bug,New version causes fast battery drain
+1262,21-03-2024,survey_comment,2.0,ok,App stuck on loading screen for 5 minutes then closed (order #911032),negative,App Bug,App crashed while stuck on loading screen for 5 minutes
+2145,unknown,survey_comment,,no_rating,Notifications stopped working after the update (order #335745),negative,App Bug,Notifications stopped working after the update
+1812,13-03-2024,support_ticket,,no_rating,"Items were missing from my delivery, got only half the order (order #586173)",negative,Delivery,"Missing items in delivery, only received half the order"
+2763,19-02-2024,survey_comment,1.0,ok,Order marked delivered but nothing arrived at my place (order #827774),negative,Delivery,Order not received despite marked as delivered
+2100,04-01-2024,app_store_review,2.0,ok,The support agent was very helpful and solved my issue quickly Agent Sana was handling it.!!!!,positive,Staff/Support,Support agent was very helpful and solved issue quickly
+1123,15-03-2024,support_ticket,2.0,ok,"I was charged twice for the same order, please refund the extra amount!!!!",negative,Billing,Customer was charged twice for the same order
+1796,21-03-2024,app_store_review,2.0,ok,Payment failed but money got deducted from my account - my pizza order in Kolkata,negative,Billing,Payment failed for pizza order in Kolkata
+2093,unknown,support_ticket,1.0,ok,Driver could not find my building and just cancelled (order #558858),negative,Delivery,Driver cancelled order due to building not found
+1515,03-01-2024,app_store_review,,no_rating,Chat support gave me copy paste answers that did not help,negative,Staff/Support,Chat support was unhelpful with copy-paste answers
+2031,13-02-2024,survey_comment,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well Agent Priya was handling it.,positive,Staff/Support,Customer service agent handled complaint well
+1190,02-03-2024,app_store_review,5.0,ok,"Great experience overall, food always fresh - my pizza order in Bangalore",positive,Other,Customer had a great experience with their pizza order
+1213,17-01-2024,support_ticket,1.0,ok,"Double deduction on my card for order, need this reversed asap (order #668471)",negative,Billing,Double deduction on card for order needs reversal
+1057,20-01-2024,survey_comment,3.0,ok,The store staff was friendly when I picked up my order (order #831059),positive,Staff/Support,Friendly store staff during order pickup
+1800,06-01-2024,app_store_review,,no_rating,FOOD WAS SPILLED ALL OVER THE BAG WHEN IT REACHED ME (ORDER #324164),negative,Delivery,Order arrived with spilled food in the bag
+2256,18-01-2024,support_ticket,1.0,ok,Driver could not find my building and just cancelled. This is the first time.,negative,Delivery,Driver cancelled due to inability to find building
+1276,18-03-2024,app_store_review,1.0,ok,Got charged for a subscription I cancelled last month - my biryani order in Mumbai,negative,Billing,Charged for cancelled subscription and old order
+1971,04-02-2024,support_ticket,3.0,ok,Thank you to the agent Priya who handled my complaint so well (order #576663),positive,Staff/Support,Customer service agent handled complaint well
+2422,19-03-2024,survey_comment,,no_rating,Order marked delivered but nothing arrived at my place. This is the third time.,negative,Delivery,Order not received despite marked as delivered
+1980,21-01-2024,survey_comment,2.0,ok,The invoice amount does not match what the app showed me (order #422066),negative,Billing,Invoice amount does not match order total
+1877,16-01-2024,survey_comment,,no_rating,Notifications stopped working after the update - my pizza order in Hyderabad,negative,App Bug,Notifications stopped working after the update
+1926,02-05-2024,app_store_review,1.0,ok,CUSTOMER CARE KEPT ME ON HOLD FOR 40 MINUTES THEN DISCONNECTED. THIS IS THE FOURTH TIME.,negative,Staff/Support,Customer service disconnected after 40 minutes on hold
+1371,24-03-2024,survey_comment,5.0,ok,"Love this app, ordering is so smooth and fast - my sushi order in Pune",positive,Other,Customer had a smooth and fast ordering experience
+1312,08-03-2024,survey_comment,2.0,ok,The support agent was very helpful and solved my issue quickly Agent Neha was handling it.,positive,Staff/Support,Support agent was very helpful and solved issue quickly
+1359,03-02-2024,survey_comment,1.0,ok,"CANNOT ADD ADDRESS, THE SAVE BUTTON IS GREYED OUT AGENT PRIYA WAS HANDLING IT.",negative,App Bug,App has a greyed-out save button issue.
+1243,23-02-2024,app_store_review,3.0,ok,Driver could not find my building and just cancelled - my sushi order in Delhi!!!!,negative,Delivery,Driver cancelled order due to navigation issues
+1329,09-03-2024,support_ticket,5.0,ok,"Super easy to use and quick checkout, well done team (order #389913)",positive,Other,Customer praises ease of use and quick checkout process
+2383,10-01-2024,app_store_review,,no_rating,Customer care kept me on hold for 40 minutes then disconnected - my milk order in Mumbai,negative,Staff/Support,Customer care had a poor support experience
+1019,unknown,app_store_review,3.0,ok,Delivery person was rude and threw the bag on the floor Agent Meera was handling it.,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1711,01-02-2024,survey_comment,,no_rating,Coupon SAVE50 did not apply at checkout and I paid full price - my fruits order in Chennai,negative,Billing,"Coupon did not apply at checkout, paid full price"
+1685,17-02-2024,app_store_review,4.0,ok,"Five stars, the app is fantastic and reliable (order #761322)",positive,Other,Customer is very satisfied with the app's reliability
+1813,16-02-2024,app_store_review,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #298837)",positive,Delivery,Excellent delivery service with no issues reported
+1223,11-03-2024,support_ticket,4.0,ok,"Great experience overall, food always fresh (order #558320)",positive,Other,Customer had a great experience with fresh food delivery
+1111,14-02-2024,app_store_review,2.0,ok,Nobody from support replied to my three emails Agent Meera was handling it.,negative,Staff/Support,Support agent unresponsive to customer's emails
+1378,08-01-2024,support_ticket,2.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #773462),positive,Staff/Support,Customer service agent handled complaint well
+2298,12-02-2024,app_store_review,2.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well (order #718998),positive,Staff/Support,Customer service agent handled complaint well
+1394,25-03-2024,app_store_review,2.0,ok,"Cannot add address, the save button is greyed out Agent Anil was handling it.",negative,App Bug,Save button is greyed out when adding address
+1654,28-03-2024,survey_comment,,no_rating,The map screen freezes and I cannot place an order (order #387883),negative,App Bug,"Map screen freezes, cannot place order"
+1632,16-03-2024,support_ticket,1.0,ok,Login button does nothing on the latest update (order #873637),negative,App Bug,Login button does not work after latest update
+1923,21-01-2024,survey_comment,1.0,ok,The support agent was very helpful and solved my issue quickly (order #258898),positive,Staff/Support,Support agent was helpful and solved issue quickly
+1060,19-03-2024,app_store_review,,no_rating,"Love this app, ordering is so smooth and fast (order #572700)",positive,Other,Customer is satisfied with the app's ordering process
+2101,26-01-2024,support_ticket,1.0,ok,Nooobody from support replied to my three emails. This is the fourth time.,negative,Staff/Support,Support failed to respond to multiple emails
+1908,20-03-2024,app_store_review,,no_rating,"Great experience overall, food always fresh - my thali order in Hyderabad",positive,Other,Customer had a great experience with QuickCart
+1746,22-03-2024,support_ticket,2.0,ok,Delivery person was rude and threw the bag on the floor. This is the fourth time.!!!!,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1645,15-03-2024,survey_comment,2.0,ok,Chat support gave me copy paste answers that did not help (order #521843),negative,Staff/Support,Chat support unhelpful with copy-paste answers
+1637,11-01-2024,app_store_review,,no_rating,Coupon SAVE50 did not apply at checkout and I paid full price - my thali order in Delhi,negative,Billing,"Coupon did not apply at checkout, paid full price"
+1030,22-03-2024,support_ticket,2.0,ok,Delivery person was rude and threw the bag on the floor (order #320861),negative,Delivery,Delivery person was rude and threw the bag on the floor
+2801,25-02-2024,app_store_review,1.0,ok,Why is there a service fee I never agreed to on my bill. This is the fourth time..,negative,Billing,"Unwanted service fee on bill, fourth time it happened"
+1670,unknown,app_store_review,2.0,ok,Food was spilled all over the bag when it reached me Agent Sana was handling it.,negative,Delivery,Order arrived with spilled food in the bag
+1841,23-03-2024,survey_comment,5.0,ok,"Super easy to use and quick checkout, well done team (order #862057)",positive,Other,Customer praises ease of use and quick checkout
+2019,06-02-2024,support_ticket,1.0,ok,"My refund still hasn't come after 10 days, this is ridiculous - my milk order in Delhi",negative,Billing,Refund not received after 10 days
+1891,18-01-2024,app_store_review,4.0,ok,"Great experience overall, food always fresh Agent Rahul was handling it.!!!!",positive,Staff/Support,Customer had a positive experience with Agent Rahul
+2398,12-02-2024,support_ticket,,no_rating,The invoooice amount does not match what the app showed me (order #523631),negative,Billing,Invoice amount does not match app order total
+1097,22-02-2024,support_ticket,3.0,ok,Driver could not find my building and just cancelled (order #336574),negative,Delivery,Driver cancelled order due to building not found
+1367,23-03-2024,support_ticket,5.0,possible_mismatch,"Best delivery service in my city, never had an issue - my fruits order in Kolkata",positive,Delivery,Excellent delivery service in the reviewer's city
+2189,25-01-2024,app_store_review,2.0,ok,App stuck on loading screen for 5 minutes then closed. This is the third time.,negative,App Bug,App crashed multiple times due to loading screen issues
+1612,20-03-2024,app_store_review,1.0,ok,"Package was left at the wrong door, I never received it (order #901865)",negative,Delivery,Order was left at the wrong door
+1617,27-01-2024,app_store_review,5.0,ok,"Super easy to use and quick checkout, well done team - my biryani order in Pune",positive,Other,User had a positive experience with QuickCart
+2334,08-01-2024,support_ticket,5.0,possible_mismatch,"Best delivery service in my city, never had an issue - my groceries order in Kolkata",positive,Delivery,Excellent delivery service in the reviewer's city
+2217,unknown,survey_comment,2.0,ok,"Cannot add address, the save button is greyed out (order #392872)",negative,App Bug,Save button is greyed out when adding address
+1051,24-01-2024,app_store_review,1.0,ok,The new version drains my battery so fast - my thali order in Bangalore,negative,App Bug,New version causes battery drain with app crashes
+1016,07-03-2024,app_store_review,,no_rating,"Best delivery service in my city, never had an issue Agent Anil was handling it.",positive,Staff/Support,Agent Anil handled delivery service issue effectively
+1995,16-03-2024,survey_comment,1.0,ok,"Double deduction on my card for order, need this reversed asap. This is the third time.",negative,Billing,Double deduction on card for order needs reversal
+1777,28-02-2024,survey_comment,3.0,ok,Notifications stopped working after the update (order #881410),negative,App Bug,Notifications stopped working after the update
+1763,08-02-2024,survey_comment,2.0,ok,App keeps crashing every time I open the cart. This is the second time.,negative,App Bug,App crashes every time I open the cart
+2187,02-04-2024,app_store_review,,no_rating,Got charged for a subscription I cancelled last month (order #487395),negative,Billing,Charged for cancelled subscription last month
+2055,23-01-2024,app_store_review,1.0,ok,Notifications stopped working after the update (order #430108),negative,App Bug,Notifications stopped working after the update
+1205,05-02-2024,survey_comment,3.0,ok,"Cannot add address, the save button is greyed out (order #336290)",negative,App Bug,Save button is greyed out when adding address
+1258,05-03-2024,support_ticket,3.0,ok,Why is there a service fee I never agreed tooo on my bill - my pizza order in Hyderabad,negative,Billing,Unwanted service fee on bill for pizza order
+2327,10-01-2024,app_store_review,2.0,ok,Chat support gave me copy paste answers that did not help Agent Meera was handling it.,negative,Staff/Support,Chat support was unhelpful with copy-paste answers
+2453,26-01-2024,support_ticket,2.0,ok,"Package was left at the wrong door, I never received it. This is the third time.",negative,Delivery,"Package was left at the wrong door, never received it."
+1809,10-01-2024,support_ticket,1.0,ok,Search bar shows no results even for items that exist (order #181961),negative,App Bug,Search bar not showing results for existing items
+2138,02-03-2024,survey_comment,3.0,ok,App stuck on loading screen for 5 minutes then closed - my pizza order in Hyderabad,negative,App Bug,"App crashed while loading, lost pizza order in Hyderabad"
+2102,14-03-2024,support_ticket,1.0,ok,App keeps crashing every time I open the cart - my pizza order in Mumbai,negative,App Bug,App crashes every time I open the cart
+2492,05-02-2024,app_store_review,4.0,ok,"Super easy to use and quick checkout, well done team (order #901549)!!!!",positive,Other,Easy to use and quick checkout process
+1866,14-03-2024,survey_comment,3.0,ok,Driver could not find my building and just cancelled - my burger order in Kolkata,negative,Delivery,Driver cancelled order due to navigation issues
+1972,08-01-2024,survey_comment,,no_rating,"Best delivery service in my city, never had an issue (order #438542)",positive,Delivery,Excellent delivery service with no issues reported
+1145,03-03-2024,app_store_review,3.0,ok,Order marked delivered but nooothing arrived at my place (order #536802),negative,Delivery,Order not received despite marked as delivered
+1233,22-02-2024,app_store_review,1.0,ok,"Package was left at the wrong door, I never received it - my fruits order in Kolkata",negative,Delivery,"Order was delivered to wrong door, fruits not received"
+1092,13-02-2024,survey_comment,2.0,ok,The new version drains my battery so fast Agent Arjun was handling it.,negative,App Bug,New version causes battery drain issues
+2423,17-03-2024,support_ticket,2.0,ok,Nobody from support replied to my three emails (order #815084),negative,Staff/Support,Support failed to respond to multiple emails
+1979,28-03-2024,support_ticket,1.0,ok,Why is there a service fee I never agreed to on my bill (order #481308),negative,Billing,Unwanted service fee on bill
+2408,unknown,survey_comment,1.0,ok,Payment failed but money got deducted from my account (order #735448),negative,Billing,Payment failed with unauthorized account deduction
+1120,10-01-2024,app_store_review,2.0,ok,The support agent was very helpful and solved my issue quickly (order #728437),positive,Staff/Support,Support agent was very helpful and solved issue quickly
+1370,22-02-2024,support_ticket,,no_rating,"I was charged twice for the same order, please refund the extra amount (order #886626)",negative,Billing,"Charged twice for the same order, requesting a refund"
+2480,25-03-2024,app_store_review,3.0,ok,My order arrived almost an hour late and the food was cold (order #120520),negative,Delivery,Order arrived late and food was cold
+1277,17-03-2024,app_store_review,1.0,ok,Notifications stopped working after the update (order #181670),negative,App Bug,Notifications stopped working after the update
+1227,20-03-2024,app_store_review,1.0,ok,Food was spilled all over the bag when it reached me (order #193972),negative,Delivery,Order arrived with spilled food in the bag
+1101,04-02-2024,survey_comment,3.0,ok,Food was spilled all over the bag when it reached me. This is the second time.,negative,Delivery,Food was spilled in the bag on delivery
+2205,06-03-2024,support_ticket,2.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price Agent Vikram was handling it.,negative,Billing,"Coupon did not apply at checkout, paid full price"
+1697,03-09-2024,app_store_review,4.0,ok,"Five stars, the app is fantastic and reliable (order #704402)",positive,Other,Customer is very satisfied with the app's reliability
+1185,28-01-2024,support_ticket,3.0,ok,The support agent was very helpful and solved my issue quickly Agent Meera was handling it.,positive,Staff/Support,Support agent was very helpful and solved issue quickly
+2411,07-01-2024,app_store_review,1.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well - my fruits order in Bangalore,positive,Staff/Support,Customer praised agent Priya's handling of their complaint
+1781,01-02-2024,support_ticket,3.0,ok,Why is there a service fee I never agreed to on my bill. This is the second time.,negative,Billing,Unwanted service fee on bill for second time
+2038,25-02-2024,app_store_review,3.0,ok,"Items were missing from my delivery, got only half the order (order #346525)",negative,Delivery,"Missing items in delivery, only received half the order"
+1902,13-01-2024,survey_comment,1.0,ok,Food was spilled all over the bag when it reached me (order #335208),negative,Delivery,Order arrived with spilled food in the bag
+2267,28-02-2024,survey_comment,3.0,ok,Coupon SAVE50 did not apply at checkout and I paid full price - my milk order in Delhi,negative,Billing,Coupon failed to apply at checkout for milk order
+2359,10-01-2024,support_ticket,1.0,ok,"My refund still hasn't come after 10 days, this is ridiculous Agent Sana was handling it.",negative,Billing,Refund not received after 10 days
+1865,26-01-2024,app_store_review,1.0,ok,App keeps crashing every time I open the cart (order #399736),negative,App Bug,App crashes every time I open the cart
+2119,27-03-2024,app_store_review,2.0,ok,Delivery person was rude and threw the bag on the floor (order #833640),negative,Delivery,Delivery person was rude and threw the bag on the floor
+1543,16-02-2024,app_store_review,1.0,ok,Nobody from support replied to my three emails - my pizza order in Bangalore,negative,Staff/Support,Support failed to respond to multiple emails
+2284,13-01-2024,app_store_review,5.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #530305)",positive,Delivery,Excellent delivery service with no issues reported
+1379,17-03-2024,survey_comment,,no_rating,Delivery person was rude and threw the bag on the floor (order #641975),negative,Delivery,Delivery person was rude and threw the bag on the floor
+2275,16-01-2024,support_ticket,1.0,ok,Waited two hours and the order was finally cancelled by the app (order #643398),negative,App Bug,Order cancellation failed due to app issue
+1669,28-02-2024,survey_comment,2.0,ok,"Package was left at the wrong door, I never received it - my sushi order in Pune",negative,Delivery,"Order was delivered to wrong door, not received"
+1464,18-03-2024,survey_comment,5.0,ok,"Five stars, the app is fantastic and reliable - my burger order in Delhi",positive,Other,Customer had a positive experience with the app
+2059,01-03-2024,app_store_review,,no_rating,"Super easy to use and quick checkout, well done team Agent Anil was handling it.",positive,Staff/Support,Customer had a positive experience with Agent Anil
+1848,21-03-2024,support_ticket,,no_rating,"Looove this app, ordering is so smooth and fast",positive,Other,Customer loves the app's smooth and fast ordering process
+1164,21-01-2024,app_store_review,,no_rating,"I was charged twice for the same order, please refund the extra amount (order #772612)",negative,Billing,"Duplicate charge for same order, requesting refund"
+1298,06-02-2024,support_ticket,3.0,ok,MY ORDER ARRIVED ALMOST AN HOUR LATE AND THE FOOD WAS COLD - MY BURGER ORDER IN KOLKATA,negative,Delivery,Order arrived late and food was cold in Kolkata
+1946,unknown,support_ticket,1.0,ok,My order arrived almost an hour late and the food was cold Agent Neha was handling it.,negative,Delivery,Order arrived late and food was cold
+2494,26-01-2024,survey_comment,3.0,ok,Waited two hours and the order was finally cancelled by the app (order #372869),negative,App Bug,Order cancellation failed due to app issue
+2109,05-03-2024,support_ticket,3.0,ok,The map screen freezes and I cannot place an order (order #130237),negative,App Bug,"Map screen freezes, cannot place order"
+2292,19-02-2024,app_store_review,5.0,possible_mismatch,"Best delivery service in my city, never had an issue - my groceries order in Bangalore",positive,Delivery,Excellent delivery service in the customer's city
+2174,03-02-2024,survey_comment,1.0,ok,"I was charged twice for the same order, please refund the extra amount - my groceries order in Mumbai",negative,Billing,"Customer charged twice for same order, seeks refund"
+2434,14-01-2024,support_ticket,1.0,ok,Waited two hours and the order was finally cancelled by the app - my fruits order in Bangalore,negative,App Bug,Order cancellation failed due to app issues
+1260,19-01-2024,support_ticket,2.0,ok,The store staff was friendly when I picked up my order (order #323788),positive,Staff/Support,Friendly store staff during order pickup
+2057,11-02-2024,survey_comment,,no_rating,The new version drains my battery so fast Agent Anil was handling it.,negative,App Bug,New version causes battery drain issues
+1963,17-02-2024,app_store_review,1.0,ok,Notifications stopped working after the update - my groceries order in Hyderabad!!!!,negative,App Bug,Notifications stopped working after the update
+1824,20-02-2024,app_store_review,,no_rating,App keeps crashing every time I open the cart - my fruits order in Hyderabad,negative,App Bug,App crashes every time I open the cart
+1058,unknown,survey_comment,1.0,ok,Order marked delivered but nothing arrived at my place (order #778998),negative,Delivery,Order not received despite marked as delivered
+1561,28-03-2024,app_store_review,1.0,ok,Nobody from support replied to my three emails Agent Arjun was handling it.,negative,Staff/Support,Support agent unresponsive to customer emails
+1593,unknown,support_ticket,3.0,ok,Driver could not find my building and just cancelled - my fruits order in Hyderabad,negative,Delivery,Driver cancelled order due to navigation issues
+2428,11-01-2024,support_ticket,2.0,possible_mismatch,Thank you to the agent Priya who handled my complaint so well - my burger order in Bangalore,positive,Staff/Support,Customer praised agent Priya's handling of their complaint
+1396,12-01-2024,support_ticket,1.0,ok,Nobody from support replied to my three emails Agent Anil was handling it.,negative,Staff/Support,Support agent unresponsive to customer emails
+2332,06-03-2024,app_store_review,2.0,ok,Why is there a service fee I never agreed to on my bill - my groceries order in Mumbai!!!!,negative,Billing,Unwanted service fee on bill for Mumbai order
+1652,17-03-2024,app_store_review,4.0,possible_mismatch,"Best delivery service in my city, never had an issue (order #870158)",positive,Delivery,Excellent delivery service with no issues reported
+1879,08-01-2024,support_ticket,5.0,ok,"Five stars, the app is fantastic and reliable (order #996398)",positive,Other,Customer is very satisfied with the app's reliability
+1200,26-03-2024,support_ticket,1.0,ok,Delivery person was rude and threw the bag on the floor (order #860242),negative,Delivery,Delivery person was rude and threw the bag on the floor
+2263,17-03-2024,survey_comment,5.0,ok,"FIVE STARS, THE APP IS FANTASTIC AND RELIABLE (ORDER #645095)",positive,Other,Customer is extremely satisfied with the app's reliability.
+1537,16-01-2024,app_store_review,2.0,ok,The new version drains my battery so fast - my thali order in Delhi,negative,App Bug,New version causes battery drain with app crashes
+2015,03-03-2024,survey_comment,,no_rating,"Best delivery service in my city, never had an issue (order #899652)",positive,Delivery,Excellent delivery service with no issues reported
+1619,08-01-2024,app_store_review,1.0,ok,Order marked delivered but nothing arrived at my place (order #419484),negative,Delivery,Order not received despite delivery confirmation
+1738,27-03-2024,app_store_review,2.0,ok,The store staff was friendly when I picked up my order - my milk order in Kolkata,positive,Staff/Support,Friendly store staff during pickup in Kolkata
+1340,10-02-2024,app_store_review,1.0,ok,The invoice amount does not match what the app showed me. This is the third time.!!!!,negative,Billing,Invoice amount does not match app display
